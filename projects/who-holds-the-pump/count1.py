@@ -43,6 +43,12 @@ year_hand = defaultdict(Counter)
 with open(path, encoding="latin-1", newline="") as f:
     header = f.readline().rstrip("\r\n").split("|")
     idx = {h.strip(): i for i, h in enumerate(header)}
+    # Deviation 1 (JOURNAL.md): the file's names are not the definition file's; map them.
+    alias = {"INSP_IND": "INSP_OPER_IND", "SMP_TAKEN_DT": "SAMPLE_TAKEN_DT", "CONC": "CONCENTRATION",
+             "SMP_TYPE_CD": "SAMPLE_TYPE_CD"}
+    for a, n in alias.items():
+        if a in idx and n not in idx:
+            idx[n] = idx[a]
     need = ["INSP_OPER_IND", "SAMPLE_TAKEN_DT", "CONCENTRATION", "SAMPLE_TYPE_CD", "VOID_CD",
             "SINGLE_SAMPLE_ECV", "DEVICE_TYPE_CD"]
     missing = [n for n in need if n not in idx]
@@ -56,8 +62,9 @@ with open(path, encoding="latin-1", newline="") as f:
         c = line.split("|")
         if len(c) < len(header):
             c += [""] * (len(header) - len(c))
-        g = lambda n: c[idx[n]].strip()
-        if g("VOID_CD"):
+        g = lambda n: c[idx[n]].strip().strip('"').strip()
+        # Deviation 2 (JOURNAL.md): "?" means SAMPLE NOT VOIDED.
+        if g("VOID_CD") not in ("", "?"):
             voided += 1
             continue
         conc = num(g("CONCENTRATION"))
