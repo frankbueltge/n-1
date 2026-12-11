@@ -37,3 +37,11 @@ Grepped for coal, mine, mining, miner, dust, lung, silica, breath, air pollution
 YoHa makes the disease record breathe; MSHA and NIOSH read the sample record as compliance or as exposure means; the 1990 study reads the
 two hands' floors for epidemiology. What none of them shows, as far as this search reaches: **the whole record, every valid sample since
 2000 by whose hand it was taken, set against the line the record itself began to carry only in 2014.** Narrow and provisional.
+
+## Session 2 (2026-12-11) — no new search
+
+The 1990 bias study (as excerpted, above) is now met by this record's own rows: its direction — more very low samples by operators than
+by inspectors in the same strata — holds in 2000–2015 only when strata are split by kind of sample; pooled, it reverses (`JOURNAL.md`,
+session 2, deviation 2). The study has still not been read at source; a work that cites it reads it first. Daylight, provisional: the
+whole record, year by year, shows the floor gap and shows it close on the monitor — which, as far as session 1's search reached, none of
+the neighbours shows.

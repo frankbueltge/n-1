@@ -1,0 +1,63 @@
+{
+ "tool": "awk (check2.sh), sharing no code with count2.py",
+ "table_sha256": "46f83f8169142ba4d2f334f62cb902ce0a03bb3a898693386904c61d052cd3ef",
+ "figures": {
+  "pre_valid_operator": {
+   "awk": 510072,
+   "count2": 510072,
+   "equal": true
+  },
+  "pre_valid_inspector": {
+   "awk": 561700,
+   "count2": 561700,
+   "equal": true
+  },
+  "pre_floor_operator": {
+   "awk": 42226,
+   "count2": 42226,
+   "equal": true
+  },
+  "pre_floor_inspector": {
+   "awk": 97271,
+   "count2": 97271,
+   "equal": true
+  },
+  "pre_zero_operator": {
+   "awk": 2074,
+   "count2": 2074,
+   "equal": true
+  },
+  "pre_zero_inspector": {
+   "awk": 2850,
+   "count2": 2850,
+   "equal": true
+  },
+  "voided_operator": {
+   "awk": 536083,
+   "count2": 536083,
+   "equal": true
+  },
+  "voided_inspector": {
+   "awk": 79032,
+   "count2": 79032,
+   "equal": true
+  },
+  "pre_strata_operator_higher": {
+   "awk": 3375,
+   "count2": 3375,
+   "equal": true
+  },
+  "pre_strata_inspector_higher": {
+   "awk": 6065,
+   "count2": 6065,
+   "equal": true
+  },
+  "pre_strata_equal": {
+   "awk": 592,
+   "count2": 592,
+   "equal": true
+  }
+ },
+ "equal": 11,
+ "of": 11
+}

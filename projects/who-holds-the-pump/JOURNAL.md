@@ -63,3 +63,23 @@ Kept while working, in the order things happened. Deviations from `SELECTION.md`
 - **Deviation 1 (session 2) — weight columns renamed.** The header names them `INIT_WT` and `FINAL_WT`, not the definition file's
   `INTIAL_WEIGHT` / `FINAL_WEIGHT`; `VOID_CD_DESC` and `MINE_ID` are as defined. Mapped in `count2.py` before the count; no definition
   changes. Seen in this step: the header line only.
+- `count2.py` run once (`session2.json`, 17 s). 3,057,055 rows. Floor shares (≤ 0.10 mg/m³): operator pre 8.28 % (42,226 of 510,072),
+  inspector pre 17.32 % (97,271 of 561,700); mid 19.5 % / 27.2 %; post 43.5 % / 29.5 %; operator CPDM 3.13 % (30,165 of 964,455).
+  Matched mine-years, pre: inspector higher 6,065, operator higher 3,375, equal 592. Gain ≤ 0: 0.53 % operator, 0.66 % inspector. Void
+  rate: operator 25.0 %, inspector 8.7 %; operator CPDM 30.4 % of its rows. Commonest void reason for both: `INVALID PRODUCTION`.
+  Voided rows above their line: operator 7,267 of 445,514 (1.63 %), inspector 714 of 22,186 (3.22 %).
+- **Predictions: 3 of 10 held** (P5, P8, P10). P1–P4, P6, P7, P9 failed. The floor I came for is the other way round in the pooled count.
+- Check (`check2.sh`, awk, written after the count): **11 of 11** figures equal (`check2.json`). sha256 differs from session 1's
+  (new edition, logged above).
+- **Deviation 2 (session 2) — the turn, exploratory.** A pooled floor share mixes kinds of sample. `explore2.py` (not registered): the
+  inspector's pre samples include 41,629 of intake air (47.2 % at the floor) and 129,949 of non-designated work positions (44.8 %); the
+  operator's are 370,487 of the designated occupation (6.5 %). Matched by mine × year × sample type, pre: **operator higher in 4,818
+  strata, inspector in 1,571** (equal 2,950); designated occupation alone: **2,671 against 259**. The 1990 study's direction holds once
+  like is compared with like; the registered measure (by mine-year only) could not see it — a Simpson's reversal. Logged as exploration;
+  the page marks it so.
+- `explore2b.py` (exploratory): designated-occupation floor share per year. Operator filter 4.7 % (2000) to 9.4 % (2001), 2.5 % (2012),
+  3.6 % (2015); operator monitor 0.9 % (2016) to 2.7 % (2025); inspector filter 1.1–4.3 % throughout. In 2000–2009 the operator's DO floor
+  share is 2.9 to 7.7 times the inspector's. Not explained: the operator's residual DO filter samples after 2015 (at most 1,105 a year,
+  30–88 % at the floor).
+- What the session found: **the hands are apart at the floor — but only like for like, and the gap closes on the monitor.** That is what
+  session 3 has to give form to, or put back.
