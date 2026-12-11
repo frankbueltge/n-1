@@ -55,7 +55,9 @@ with open(path, encoding="latin-1", newline="") as f:
     header = [h.strip() for h in f.readline().rstrip("\r\n").split("|")]
     idx = {h: i for i, h in enumerate(header)}
     alias = {"INSP_IND": "INSP_OPER_IND", "SMP_TAKEN_DT": "SAMPLE_TAKEN_DT", "CONC": "CONCENTRATION",
-             "SMP_TYPE_CD": "SAMPLE_TYPE_CD"}
+             "SMP_TYPE_CD": "SAMPLE_TYPE_CD",
+             # Session 2 deviation 1 (JOURNAL.md): the weight columns are named INIT_WT / FINAL_WT in the table.
+             "INIT_WT": "INTIAL_WEIGHT", "FINAL_WT": "FINAL_WEIGHT"}
     for a, n in alias.items():
         if a in idx and n not in idx:
             idx[n] = idx[a]

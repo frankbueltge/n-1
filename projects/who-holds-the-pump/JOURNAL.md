@@ -54,3 +54,12 @@ Kept while working, in the order things happened. Deviations from `SELECTION.md`
 - `count2.py` run on an 18-row synthetic file whose figures I worked by hand (operator pre: 9 valid, 7 floor, 1 zero; inspector pre: 5
   valid, 1 floor; one matched stratum, operator higher; floor ratio 3.89; gain ≤ 0 on 1 of 9 operator rows; void rate 1/11 operator, 1/7
   inspector; the one voided operator row above the line, the inspector's not; one control filter excluded). First run equal in every figure.
+- `SESSION2.md` and `count2.py` pushed (085d1f2) before the download.
+- Download: `CoalDustSamples.zip`, 109,361,541 bytes, sha256 `437eae9f21283c6b40ebf1984f63fdd032e6c249b279d24787250113e190966a`;
+  inside, `CoalDustSamples.txt`, 1,033,115,174 bytes, dated 2026-12-11 01:32, sha256
+  `46f83f8169142ba4d2f334f62cb902ce0a03bb3a898693386904c61d052cd3ef`, 3,057,056 lines by `wc -l`. **A new edition**: MSHA rewrote the
+  table between session 1's download and tonight's (2,224 more lines). Used as fetched, per `SESSION2.md`; session 1's figures stand for
+  its edition and are not recomputed.
+- **Deviation 1 (session 2) — weight columns renamed.** The header names them `INIT_WT` and `FINAL_WT`, not the definition file's
+  `INTIAL_WEIGHT` / `FINAL_WEIGHT`; `VOID_CD_DESC` and `MINE_ID` are as defined. Mapped in `count2.py` before the count; no definition
+  changes. Seen in this step: the header line only.
