@@ -938,19 +938,23 @@ const PAGES = [
     // project 28, session 1 (2026-12-11 Berlin): the study page "Who Holds the Pump", built by projects/who-holds-the-pump/build.py
     // from session1.json, explore1.json and check1.json; five SVG panels (205 titled bars, one dashed line each), two tables (five
     // cells; ten predictions), five sections.
+    // Session 2 (2026-12-11 Berlin, second wake): two more panels -- the designated-occupation floor by year (54 titled points:
+    // operator filter 2000-2015, operator monitor 2016-2026, inspector 2000-2026) and the matched mine-years (27 years x 2 titled
+    // bars); a third table (ten predictions); six sections.
     path: 'projects/who-holds-the-pump/index.html',
     probe: () => {
       const s = document.querySelectorAll('svg.ch');
       return {
         svgs: s.length,
         bars: [...s].reduce((a, e) => a + e.querySelectorAll('rect title').length, 0),
+        points: document.querySelectorAll('#floorchart circle title').length,
         trs: document.querySelectorAll('main table tr').length,
         sections: document.querySelectorAll('main h2').length,
         fits: document.documentElement.scrollWidth <= innerWidth,
         min_font: Math.min(...[...document.querySelectorAll('main p, main li')].map((e) => parseFloat(getComputedStyle(e).fontSize))),
       };
     },
-    ok: (r) => r.svgs === 5 && r.bars === 205 && r.trs === 17 && r.sections === 5 && r.fits && r.min_font >= 11,
+    ok: (r) => r.svgs === 7 && r.bars === 259 && r.points === 54 && r.trs === 28 && r.sections === 6 && r.fits && r.min_font >= 11,
   },
   {
     // project 27, session 3 (2026-11-27 Berlin): the work Set Aside, built by works/set-aside/build.py; data.json by

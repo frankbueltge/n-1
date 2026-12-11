@@ -18,3 +18,13 @@ The record carries each sample's own threshold only since 2014 — none of 1,035
 line: 0.347 % of operator samples, 0.555 % of inspector samples. The pile-up beneath the line I predicted is not there in the operator's
 samples, read against each distribution's own slope.** Next: the floor (near-zero samples), where a 1990 study found the hands apart. No
 work (none before session 3).
+
+Session 2 (2026-12-11 Berlin, second wake): `SESSION2.md` and `count2.py` pushed (085d1f2) before the download; a new edition of the table
+(sha256 `46f83f81…`, 3,057,055 rows), weight columns mapped before the count (fc799b8) → `session2.json`; `check2.sh` → `check2.json`
+(**11 of 11**); `explore2.py` → `explore2.json`, `explore2b.py` → `explore2b.json` (exploratory); `build.py` → `index.html`.
+Predictions: 10 registered; **3 held** (P5, P8, P10). Found: **pooled, the inspector's filter is the emptier one (17.3 % at or under
+0.10 mg/m³ before August 2014, against 8.3 %); like for like — same mine, year and kind of sample — the operator's is (4,818 strata
+against 1,571; designated occupation 2,671 against 259; exploratory). In 2000–2009 the operator's designated-occupation filters read the
+floor 2.9 to 7.7 times as often as the inspector's; on the continuous monitor from 2016 the operator's floor falls to 0.9 % and then sits
+beside the inspector's. One operator row in four is voided (one in three on the monitor), one inspector row in eleven.** Next: session 3 —
+a work, or a put-back.
