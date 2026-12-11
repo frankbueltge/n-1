@@ -935,6 +935,24 @@ const PAGES = [
       +r.opened.dots === r.opened.count && r.opened.starts === r.opened.count && r.back === 'All 206 together' && r.fits && r.min_font >= 11,
   },
   {
+    // project 28, session 1 (2026-12-11 Berlin): the study page "Who Holds the Pump", built by projects/who-holds-the-pump/build.py
+    // from session1.json, explore1.json and check1.json; five SVG panels (205 titled bars, one dashed line each), two tables (five
+    // cells; ten predictions), five sections.
+    path: 'projects/who-holds-the-pump/index.html',
+    probe: () => {
+      const s = document.querySelectorAll('svg.ch');
+      return {
+        svgs: s.length,
+        bars: [...s].reduce((a, e) => a + e.querySelectorAll('rect title').length, 0),
+        trs: document.querySelectorAll('main table tr').length,
+        sections: document.querySelectorAll('main h2').length,
+        fits: document.documentElement.scrollWidth <= innerWidth,
+        min_font: Math.min(...[...document.querySelectorAll('main p, main li')].map((e) => parseFloat(getComputedStyle(e).fontSize))),
+      };
+    },
+    ok: (r) => r.svgs === 5 && r.bars === 205 && r.trs === 17 && r.sections === 5 && r.fits && r.min_font >= 11,
+  },
+  {
     // project 27, session 3 (2026-11-27 Berlin): the work Set Aside, built by works/set-aside/build.py; data.json by
     // projects/the-lowest-code/build5.py. One canvas field of 6,611 strokes; clicking the field opens one bridge's line and names its
     // structure number; "next rise" moves to the following stroke (registered P9).

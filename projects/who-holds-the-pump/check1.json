@@ -1,0 +1,44 @@
+{
+ "tool": "check1.sh (awk)",
+ "table_sha256": "b9adea1f838dae600df64275d39f20aa70a28b65525dc88a65bb3fceaf6bee4a",
+ "wc_l": 3054832,
+ "wc_l_equals_rows_plus_header": true,
+ "figures": {
+  "rows": {
+   "awk": 3054831,
+   "count": 3054831,
+   "equal": true
+  },
+  "valid_operator": {
+   "awk": 1608947,
+   "count": 1608947,
+   "equal": true
+  },
+  "valid_inspector": {
+   "awk": 831081,
+   "count": 831081,
+   "equal": true
+  },
+  "operator_G1_beneath": {
+   "awk": 253,
+   "count": 253,
+   "equal": true
+  },
+  "operator_G1_justabove": {
+   "awk": 177,
+   "count": 177,
+   "equal": true
+  },
+  "inspector_G1_beneath": {
+   "awk": 130,
+   "count": 130,
+   "equal": true
+  },
+  "inspector_G1_justabove": {
+   "awk": 77,
+   "count": 77,
+   "equal": true
+  }
+ },
+ "held": 7
+}
