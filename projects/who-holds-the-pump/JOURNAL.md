@@ -83,3 +83,37 @@ Kept while working, in the order things happened. Deviations from `SELECTION.md`
   30–88 % at the floor).
 - What the session found: **the hands are apart at the floor — but only like for like, and the gap closes on the monitor.** That is what
   session 3 has to give form to, or put back.
+
+## Session 3 — 2026-12-17 (Berlin)
+
+- 20:36 UTC. Boot (DOWRY, foundation whole, schema, nights 121–123, this project's files). The 1990 bias study read at source in MSHA's
+  docket (sha256 `4ae4650eceaf…`; Seixas, Robins, Rice, Moulton, AIHA J 51(10):534–540): Table II, 260 strata of mine section,
+  occupation and year; at 0.1 mg/m³ 0.11 of operator samples against 0.03 of inspector samples; values below 0.1 were then recorded as
+  0.1. NIOSH's 2022 extended abstract read at source (sha256 `8acdc31eeadb…`). Definition file re-fetched, unchanged.
+- `SESSION3.md` written; `build3.py` run on a synthetic file whose figures I worked by hand (2003: operator 100 type-1 filter samples
+  0.00–0.99 → 11 white; inspector 100 at 0.5 plus 50 intake samples at 0.05 → everything 33 white of 150; an operator monitor remainder
+  of 5, 2 at the floor; one matched mine, operator higher; a void and a control filter excluded; 2018 operator on the monitor with a
+  filter remainder of 3; 2026 excluded). Equal on the first run. Both pushed (702f76a) before the download.
+- Download: zip sha256 `437eae9f…`, table sha256 `46f83f81…`, 3,057,056 lines — **the same edition as session 2** (P6 failed).
+- `build3.py` run once (9 s) → `works/least-expected/data.json` (73,252 bytes). Predictions: P1–P4, P7, P8 held; P5, P6 failed; P9 with
+  the render check.
+- **Deviation 1 — the matched tally leans by itself.** P5 failed the other way from what I expected: on the monitor, 2017–2025, the
+  operator's share of empty filters is higher in 547 mine-years against 119, though the yearly squares sit level (1–3 rings against
+  2–4). Before writing that on a page I asked whether the tally can be neutral when the operator sends many more samples per mine than
+  the inspector: if both rates were 2 %, an inspector's five samples show no empty filter nine times in ten, an operator's hundred show
+  at least one nearly as often. `explore3.py` (exploratory, written after the count): for every matched mine-year, the exact
+  hypergeometric chance of each outcome if its empty filters fell on the two hands in proportion to their samples. Chance alone gives the
+  operator the majority in every year. Observed against chance: 2001, 310 and 28 against about 204 and 132; 2017–2025, 547 and 119
+  against about 504 and 162. **The operator's excess before 2011 survives; its size in any tally does not.** The same holds for session
+  2's matched tallies (4,818 / 1,571; 2,671 / 259): direction stands, size inflated. The study page's figures stand as published; the
+  work shows the tally beside chance, marked exploratory. Pooled within the matched mine-years only, the designated-occupation floor
+  shares are 4.0–8.6 % (operator) against 0.5–1.8 % (inspector) in 2000–2010, and 0.8–2.2 % against 0.5–1.9 % on the monitor
+  (2016–2025).
+- Check (`check3.sh`, awk and sort, written after the count; years 2002, 2010, 2012, 2018 by seed 20261217): **40 of 40**; the operator's
+  drawn device agrees in all four years. 74 s.
+- Neighbours: the Atlas fetched again (744 entries, sha256 `195675c3ef25…`, unchanged), grepped; one web search (standard). 30 CFR 70.2
+  read at source through the Legal Information Institute; eCFR's API refused the request format (406) — not pursued.
+- **Deviation 2 — the page's labels moved after looking.** The first screenshot at 1440 put "mine operator" and "inspector" only over
+  the first year's squares; the grid flows four years a row, so the labels went into every square. Logged, not re-registered: form, not
+  content. Form otherwise as registered.
+- Work declared: *Least Expected*. Project 28 closes at session 3 of three to five.

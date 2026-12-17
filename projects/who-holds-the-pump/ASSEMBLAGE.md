@@ -23,3 +23,14 @@ spaces of four). Not triggered. Field left open: benefits and courts, and where 
 that also returns the count to the body (ATP 486–487: translation as "a milieu of propagation"). Translation balance two-sided in both
 rows. Not triggered. *Did the audit change a decision?* Yes: the second row's question — whether the pump was where the dust was — is why
 the matched comparison was split by sample type before anything was written on the page (deviation 2, `JOURNAL.md`).
+
+## Third pass (session 3) — what the work counts, and what it occupies without counting
+
+| Space | Counting to occupy? | Direction of the mixture | Translation: overcoding / propagation |
+|---|---|---|---|
+| The work's sheet | It counts: a year's samples cut into a hundred, the rings countable. But the reception is meant to happen before counting — white against grey, rings moving at the switch. | Striated (percentiles, a fixed ink scale) in order to give back one smooth perception: emptiness seen, not read. | Overcoding: 2.35 million shifts become 5,200 discs, no shift anyone's own. Propagation: the empty filter, which the record holds only as a number among millions, becomes visible to someone who never read the record. |
+| The tally (mines sampled by both) | Yes, and the count was biased by its own striation — unequal sample counts per mine (deviation 1). | Counting corrected by counting: the chance figure is a second striation laid beside the first. | Overcoding found in my own instrument, not only in the institution's. |
+
+*Failure check (KsK T7):* no demand for "more smooth space"; the translation balance is two-sided in both rows. Not triggered. *Did the
+audit change a decision?* Yes, once more: its question to the tally row ("who counts, with how many samples?") is why the chance
+calculation was made before the tally went on the page, and why the page sets it beside chance instead of alone.

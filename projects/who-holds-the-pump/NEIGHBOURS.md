@@ -45,3 +45,22 @@ by inspectors in the same strata — holds in 2000–2015 only when strata are s
 session 2, deviation 2). The study has still not been read at source; a work that cites it reads it first. Daylight, provisional: the
 whole record, year by year, shows the floor gap and shows it close on the monitor — which, as far as session 1's search reached, none of
 the neighbours shows.
+
+## Session 3 (2026-12-17) — before the work
+
+- **Read at source tonight:** Seixas, Robins, Rice, Moulton, "Assessment of potential biases in the application of MSHA respirable coal
+  mine dust data to an epidemiologic study", *Am. Ind. Hyg. Assoc. J.* 51(10):534–540 (1990), as filed in MSHA's docket (sha256
+  `4ae4650eceaf…`): Table II (p. 536), 260 strata of mine section, occupation and year; fraction at 0.1 mg/m³ 0.11 (operator) against
+  0.03 (inspector); "these 0.1 mg/m3 samples that are least expected to be found at the mine face"; "strong evidence that these low
+  samples do not well represent actual exposure conditions"; an estimated bias of −13 % on the operator mean. The excerpt of session 1
+  holds. Colinet and Mischler, NIOSH, *Mining, Metallurgy & Exploration* 39:283–290 (2022), extended abstract (sha256 `8acdc31eeadb…`):
+  the CPDM's display; overexposures down 63–86 % for four occupations. 30 CFR 70.2 (designated occupation), via the Legal Information
+  Institute.
+- **The Atlas of Data Art**, fetched again (744 entries, sha256 `195675c3ef25…`, the same as session 1), grepped for coal, dust, filter,
+  lung, miner, mining, mine, air pollution, particulate, breath, respiration (and German forms): 35 hits. Near: YoHa, *Coal Fired
+  Computers* (2010) and *Lungs, Slave Labour* (2002), as in session 1; **Making Sense – Citizen Sensing Toolkit** (2018) and **Waag
+  Society, Amsterdam Smart Citizens Lab** (2016), citizens measuring their own air (entries "toVerify", read in the Atlas only);
+  *Hyper-Dust* (2023), Saharan dust as a carrier of ecology — far. None made from occupational dust-sampling records.
+- **One web search** (standard mode), "artwork data visualization coal mine dust samples black lung MSHA operator sampling": no artwork
+  from such records in the results; NIOSH's "Faces of Black Lung" named in a summary, not read.
+- Daylight, argued in `works/least-expected/WORK.md`.

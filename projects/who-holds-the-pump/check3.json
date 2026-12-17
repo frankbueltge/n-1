@@ -1,0 +1,375 @@
+{
+ "seed": 20261217,
+ "years": [
+  2002,
+  2010,
+  2012,
+  2018
+ ],
+ "held": 40,
+ "of": 40,
+ "figures": [
+  {
+   "year": 2002,
+   "state": "same",
+   "hand": "operator",
+   "figure": "n",
+   "awk": 24614,
+   "data": 24614,
+   "equal": true
+  },
+  {
+   "year": 2002,
+   "state": "same",
+   "hand": "operator",
+   "figure": "floor",
+   "awk": 2277,
+   "data": 2277,
+   "equal": true
+  },
+  {
+   "year": 2002,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "n",
+   "awk": 4360,
+   "data": 4360,
+   "equal": true
+  },
+  {
+   "year": 2002,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "floor",
+   "awk": 76,
+   "data": 76,
+   "equal": true
+  },
+  {
+   "year": 2002,
+   "state": "everything",
+   "hand": "operator",
+   "figure": "n",
+   "awk": 35438,
+   "data": 35438,
+   "equal": true
+  },
+  {
+   "year": 2002,
+   "state": "everything",
+   "hand": "operator",
+   "figure": "floor",
+   "awk": 3974,
+   "data": 3974,
+   "equal": true
+  },
+  {
+   "year": 2002,
+   "state": "everything",
+   "hand": "inspector",
+   "figure": "n",
+   "awk": 38051,
+   "data": 38051,
+   "equal": true
+  },
+  {
+   "year": 2002,
+   "state": "everything",
+   "hand": "inspector",
+   "figure": "floor",
+   "awk": 5633,
+   "data": 5633,
+   "equal": true
+  },
+  {
+   "year": 2002,
+   "state": "same",
+   "hand": "operator",
+   "figure": "median",
+   "awk": 0.618,
+   "data": 0.618,
+   "equal": true
+  },
+  {
+   "year": 2002,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "median",
+   "awk": 0.788,
+   "data": 0.788,
+   "equal": true
+  },
+  {
+   "year": 2010,
+   "state": "same",
+   "hand": "operator",
+   "figure": "n",
+   "awk": 26821,
+   "data": 26821,
+   "equal": true
+  },
+  {
+   "year": 2010,
+   "state": "same",
+   "hand": "operator",
+   "figure": "floor",
+   "awk": 1327,
+   "data": 1327,
+   "equal": true
+  },
+  {
+   "year": 2010,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "n",
+   "awk": 3983,
+   "data": 3983,
+   "equal": true
+  },
+  {
+   "year": 2010,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "floor",
+   "awk": 46,
+   "data": 46,
+   "equal": true
+  },
+  {
+   "year": 2010,
+   "state": "everything",
+   "hand": "operator",
+   "figure": "n",
+   "awk": 36005,
+   "data": 36005,
+   "equal": true
+  },
+  {
+   "year": 2010,
+   "state": "everything",
+   "hand": "operator",
+   "figure": "floor",
+   "awk": 2479,
+   "data": 2479,
+   "equal": true
+  },
+  {
+   "year": 2010,
+   "state": "everything",
+   "hand": "inspector",
+   "figure": "n",
+   "awk": 39336,
+   "data": 39336,
+   "equal": true
+  },
+  {
+   "year": 2010,
+   "state": "everything",
+   "hand": "inspector",
+   "figure": "floor",
+   "awk": 7905,
+   "data": 7905,
+   "equal": true
+  },
+  {
+   "year": 2010,
+   "state": "same",
+   "hand": "operator",
+   "figure": "median",
+   "awk": 0.554,
+   "data": 0.554,
+   "equal": true
+  },
+  {
+   "year": 2010,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "median",
+   "awk": 0.655,
+   "data": 0.655,
+   "equal": true
+  },
+  {
+   "year": 2012,
+   "state": "same",
+   "hand": "operator",
+   "figure": "n",
+   "awk": 26616,
+   "data": 26616,
+   "equal": true
+  },
+  {
+   "year": 2012,
+   "state": "same",
+   "hand": "operator",
+   "figure": "floor",
+   "awk": 659,
+   "data": 659,
+   "equal": true
+  },
+  {
+   "year": 2012,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "n",
+   "awk": 3860,
+   "data": 3860,
+   "equal": true
+  },
+  {
+   "year": 2012,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "floor",
+   "awk": 56,
+   "data": 56,
+   "equal": true
+  },
+  {
+   "year": 2012,
+   "state": "everything",
+   "hand": "operator",
+   "figure": "n",
+   "awk": 34895,
+   "data": 34895,
+   "equal": true
+  },
+  {
+   "year": 2012,
+   "state": "everything",
+   "hand": "operator",
+   "figure": "floor",
+   "awk": 1603,
+   "data": 1603,
+   "equal": true
+  },
+  {
+   "year": 2012,
+   "state": "everything",
+   "hand": "inspector",
+   "figure": "n",
+   "awk": 39192,
+   "data": 39192,
+   "equal": true
+  },
+  {
+   "year": 2012,
+   "state": "everything",
+   "hand": "inspector",
+   "figure": "floor",
+   "awk": 8838,
+   "data": 8838,
+   "equal": true
+  },
+  {
+   "year": 2012,
+   "state": "same",
+   "hand": "operator",
+   "figure": "median",
+   "awk": 0.552,
+   "data": 0.552,
+   "equal": true
+  },
+  {
+   "year": 2012,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "median",
+   "awk": 0.596,
+   "data": 0.596,
+   "equal": true
+  },
+  {
+   "year": 2018,
+   "state": "same",
+   "hand": "operator",
+   "figure": "n",
+   "awk": 33670,
+   "data": 33670,
+   "equal": true
+  },
+  {
+   "year": 2018,
+   "state": "same",
+   "hand": "operator",
+   "figure": "floor",
+   "awk": 513,
+   "data": 513,
+   "equal": true
+  },
+  {
+   "year": 2018,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "n",
+   "awk": 2330,
+   "data": 2330,
+   "equal": true
+  },
+  {
+   "year": 2018,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "floor",
+   "awk": 49,
+   "data": 49,
+   "equal": true
+  },
+  {
+   "year": 2018,
+   "state": "everything",
+   "hand": "operator",
+   "figure": "n",
+   "awk": 114719,
+   "data": 114719,
+   "equal": true
+  },
+  {
+   "year": 2018,
+   "state": "everything",
+   "hand": "operator",
+   "figure": "floor",
+   "awk": 6956,
+   "data": 6956,
+   "equal": true
+  },
+  {
+   "year": 2018,
+   "state": "everything",
+   "hand": "inspector",
+   "figure": "n",
+   "awk": 24831,
+   "data": 24831,
+   "equal": true
+  },
+  {
+   "year": 2018,
+   "state": "everything",
+   "hand": "inspector",
+   "figure": "floor",
+   "awk": 7089,
+   "data": 7089,
+   "equal": true
+  },
+  {
+   "year": 2018,
+   "state": "same",
+   "hand": "operator",
+   "figure": "median",
+   "awk": 0.572,
+   "data": 0.572,
+   "equal": true
+  },
+  {
+   "year": 2018,
+   "state": "same",
+   "hand": "inspector",
+   "figure": "median",
+   "awk": 0.515,
+   "data": 0.515,
+   "equal": true
+  }
+ ],
+ "table_sha256": "46f83f8169142ba4d2f334f62cb902ce0a03bb3a898693386904c61d052cd3ef",
+ "operator_device_agrees": true
+}
