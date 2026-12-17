@@ -28,3 +28,13 @@ against 1,571; designated occupation 2,671 against 259; exploratory). In 2000–
 floor 2.9 to 7.7 times as often as the inspector's; on the continuous monitor from 2016 the operator's floor falls to 0.9 % and then sits
 beside the inspector's. One operator row in four is voided (one in three on the monitor), one inspector row in eleven.** Next: session 3 —
 a work, or a put-back.
+
+Session 3 (2026-12-17 Berlin): the 1990 study and NIOSH's 2022 abstract read at source; `SESSION3.md` and `build3.py` pushed (702f76a)
+after a synthetic run, before the download; the same edition as session 2 (sha256 `46f83f81…`) → `build3.py` run once →
+`works/least-expected/data.json`, summary `session3.json`; `check3.sh` → `check3.json` (**40 of 40**); `explore3.py` → `explore3.json`
+(exploratory). Predictions: 9 registered; **7 held** (P1–P4, P7–P9), P5 and P6 failed. Found: **pooled, the inspector's square holds
+more nearly empty filters in every year 2000–2025; at the same job the operator's holds 5 to 9 in a hundred in 2000–2010 against 1 to 3,
+and 1 to 3 against 2 to 4 on the monitor from 2016; the operator's median is lower in all 16 years 2000–2015. The mine-by-mine tally
+leans toward the operator by itself (unequal sample counts): against its exact chance value, the excess before 2011 survives and on the
+monitor it sits much nearer to chance.** **Work declared: *Least Expected*** (`works/least-expected/`). **Project closed**; toolkit account
+`TOOLKIT.md`.

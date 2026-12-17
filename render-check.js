@@ -980,6 +980,24 @@ const PAGES = [
     },
     ok: (r) => r.strokes === 6611 && r.bridges === 5466 && r.lines33 && r.ok1 && r.ok2 && r.moved && r.fits && r.min_font >= 11,
   },
+  {
+    // project 28, session 3 (2026-12-17 Berlin): the work Least Expected, built by works/least-expected/build.py; data inlined from
+    // data.json (projects/who-holds-the-pump/build3.py). 26 years x 2 squares x 100 discs; the switch to "everything" moves the open
+    // rings (registered P9).
+    path: 'works/least-expected/index.html',
+    probe: async () => {
+      const rings = () => [...document.querySelectorAll('#years circle')].filter((c) => c.getAttribute('stroke-opacity') === '1').length;
+      const n = document.querySelectorAll('#years circle').length, sq = document.querySelectorAll('#years svg').length;
+      const same = rings();
+      document.getElementById('b-all').click();
+      const all = rings(), pressed = document.getElementById('b-all').getAttribute('aria-pressed');
+      document.getElementById('b-same').click();
+      return { n, sq, same, all, pressed, back: rings(),
+        fits: document.documentElement.scrollWidth <= innerWidth,
+        min_font: Math.min(...[...document.querySelectorAll('.notes p, .lead')].map((e) => parseFloat(getComputedStyle(e).fontSize))) };
+    },
+    ok: (r) => r.n === 5200 && r.sq === 52 && r.same > 0 && r.all > r.same && r.pressed === 'true' && r.back === r.same && r.fits && r.min_font >= 11,
+  },
 ];
 
 (async () => {
