@@ -20,7 +20,7 @@
  "P7": true,
  "P8_check": "40 of 40",
  "P8": true,
- "P9": null,
+ "P9": true,
  "whites_same": {
   "2000": [
    5,
@@ -232,5 +232,6 @@
    8,
    32
   ]
- }
+ },
+ "P9_note": "render-check.js 92 of 92 ok at 1440 and 390, server-free mode, exit 0"
 }
