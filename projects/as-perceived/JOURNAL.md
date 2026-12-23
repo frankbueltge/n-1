@@ -49,3 +49,13 @@ are marked.
   the officer has no word (*mixed*) and where the person has none left.
 - **Lead for session 2.** The same phrase, two different words: of people who say *White and Black Caribbean*, some are written Black and some
   White. Same own word, same force, same year: does the search differ — its reason, its power, what is found, whether clothes come off?
+
+## Session 2 — 2026-12-24 (Berlin), night 126
+
+- 23:33 UTC (00:33 Berlin). Boot. PACE Code A read again at source for clothing (3.5–3.7) and for when the record is made (4.1–4.2B). Four web searches (standard), one PubMed record.
+- `count2.py` on a synthetic folder of 73 rows worked by hand (rates, z, and the count by place). The first run stopped: a set with no stratum divided by zero. Fixed; then
+  every figure equal.
+- 23:36 UTC. `SESSION2.md` and `count2.py` pushed (288b586) before any file was downloaded again.
+- `fetch.py` again: 5,772 files, every hash of the four archives as in session 1. No new edition this time.
+- `count2.py values` (no ethnicity read): 20 reasons, 28 powers, 17 outcomes. Sorted by the registered rules into `values2.json`, committed before the count. Seen while sorting: the clothing
+  field is empty in 2,475,605 of 5,105,472 searches, nearly half; of those filled, 77,920 say True. An empty field is not a No, so half the record is silent on this question.
