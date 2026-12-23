@@ -49,3 +49,29 @@ are marked.
   the officer has no word (*mixed*) and where the person has none left.
 - **Lead for session 2.** The same phrase, two different words: of people who say *White and Black Caribbean*, some are written Black and some
   White. Same own word, same force, same year: does the search differ — its reason, its power, what is found, whether clothes come off?
+
+## Session 2 — 2026-12-24 (Berlin), night 126
+
+- 23:33 UTC (00:33 Berlin). Boot. PACE Code A read again at source for clothing (3.5–3.7) and for when the record is made (4.1–4.2B). Three web searches (standard), one PubMed record.
+- `count2.py` on a synthetic folder of 73 rows worked by hand (rates, z, and the count by place). The first run stopped: a set with no stratum divided by zero. Fixed; then
+  every figure equal.
+- 23:36 UTC. `SESSION2.md` and `count2.py` pushed (288b586) before any file was downloaded again.
+- `fetch.py` again: 5,772 files, every hash of the four archives as in session 1. No new edition this time.
+- `count2.py values` (no ethnicity read): 20 reasons, 28 powers, 17 outcomes. Sorted by the registered rules into `values2.json`, committed before the count. Seen while sorting: the clothing
+  field is empty in 2,475,605 of 5,105,472 searches, nearly half; of those filled, 77,920 say True. An empty field is not a No, so half the record is silent on this question.
+- `count2.py count`, run once → `session2.json`. **5 of 11 predictions held** (P2, P3, P6, P7, P11). P8 fails at 2.90 standard errors against a bar of 3; it stays failed.
+- Check (`check2.mjs`, JavaScript, own reader and own rules for the values, written after the count): **9 of 9**.
+- **Exploratory (`explore2.py`), not registered.** (1) What could make the gaps alone, one at a time: one phrase, repeated rows, the Metropolitan Police, one force, one year. The weapon gap: 2.8 and 3.1 points for the two
+  phrases, 2.7 with repeats counted once, 2.7 without and 2.7 within the Metropolitan Police, above zero in 12 of 12 years and in 11 of 14 forces with 100 or more such searches written White. Stolen goods: below zero in 10 of 12 years, 12 of 14 forces.
+  (2) With the reason held still too, arrest stays (+2.3 points, z 4.2; in the same place as well +3.0, z 2.9); clothing +0.9, z 2.4. (3) *Any other mixed background*, left out by the registration, 34,474 searches:
+  weapons +4.1 (z 10.2), stolen goods −4.6 (z −12.3), clothing +1.4 (z 4.7), drugs +1.5 (z 3.0). A larger group and a vaguer phrase; not a rescue of P8.
+- **A detour, and it changed the page.** P9 expected the search to go with the officer's word more than with the person's. I held the officer's word still instead (people written Black who say Black against people written Black who say *White and Black*): the person's own word goes
+  with the search too (weapons +2.3, z 11.9). The registered comparison alone would have told half of it. The page says stairs: both words.
+- **What did not fit.** People who say *mixed* are arrested more often than either pole, whichever word is written (20.0 and 17.8 of 100, against 17.7 and 14.1). Followed one step: the person's own word is missing in 12.8 % of
+  searches that end in arrest and 16.8 % of those that end in nothing (same force, year and officer's word). An arrest is written up with the custody record (PACE Code A, 4.2B), where the question may be asked again. **Conjecture.**
+- **The empty column.** Followed month by month: no search in the Metropolitan Police's files has the clothing field filled before February 2024 (1,610,427 searches, April 2015 – January 2024); from then on none is empty. The force's note at the
+  London Datastore says its dashboard data come from another system after February 2024. That both changes are one is likely, not stated.
+- **Found while looking for neighbours:** the same page of the Metropolitan Police lists which census phrases it counts under the officer's four words; *Mixed White and Black Caribbean* and *African* stand under Black, *Mixed White and Asian* under Asian.
+  I had taken the officers' list as having no place for *mixed*. In London the place is assigned.
+- Page looked at (1100 and 390 px, light and dark). The registered *carried* would have put the poles at 0 and 1 (`LINES.md`, entry 2); drawn in shares of 100 instead. A minus sign was a hyphen; mended.
+- **Lead for session 3.** A work, or a put-back. The form has to come from two words standing beside one person: what was said, what was written, and the space between them that the record cannot fill.

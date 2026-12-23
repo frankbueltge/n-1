@@ -33,3 +33,22 @@ Grepped for stop and search, stop and frisk, racial, ethnic, race, census, polic
 ## Daylight, provisional
 
 No work found that sets the two words beside each other from the whole published record. To be argued at a work, not here.
+
+## Added in session 2 (2026-12-24)
+
+Six more web searches (standard) and one PubMed record; the Atlas (same file, sha256 `195675c3ef25…`) grepped for Piper, Fulbeck, hapa, mixed-race, passing, skin colour, self-identif: nothing.
+
+- **Jones and others, "Using 'socially assigned race' to probe White advantages in health status", *Ethnicity & Disease* 18(4), 2008, 496–504** (abstract read at PubMed, 19157256) — **nearest study in move, and the source of session 2's question.** Among
+  people who give the same word for themselves, those whom others usually classify as White report better health; for those who say *more than one race*, 23.6 points between "assigned White" and "assigned Black". There the person reports how others see
+  them; here the other writes it down. Theirs is a survey of health, this a record of searches.
+- **Laniyonu and Donahue 2023, *Criminology* 61(2), 295–315** (abstract read at Crossref, 10.1111/1745-9125.12329) — corrects session 1's excerpt: the most common discordance in their sample is Hispanic people recorded as White, and it can hide a disparity
+  in who is cited. They ask what the difference does to an estimate. Session 2 asks what goes with it. Full text still not read.
+- **Saperstein and Penner 2010, *Social Problems* 57(1), 92–113** (abstract read) — people who have been in prison are afterwards more often seen as Black. **Disputed:** Hannon and DeFina 2016, *Sociological Science* (as excerpted), find the result fragile. Either way it names the
+  direction this record cannot exclude: that what happened colours the word.
+- **Metropolitan Police, definitions to its stop and search dashboard** (London Datastore, read at source) — assigns the three *Mixed White and …* phrases to the officer's words Black, Black and Asian.
+- **Adrian Piper, *My Calling (Card) #1*, 1986–1990** (Walker Art Center's record read; the card's text not on the page and not quoted) — a small printed card with which the artist, taken for white, corrects how she is perceived. **Nearest work in move**, and from the other side: there the person
+  hands the word to the one who misread; here the officer writes, and the person does not see the column. That description of the card is from general knowledge, to be read at a source before a work cites it.
+- **Kip Fulbeck, *The Hapa Project*, since 2001** (UCSB, read at source) — portraits of over 1,200 multiracial people, each with a handwritten answer to "What are you?". **Nearest in subject to the phrase itself:** a person's own answer at full length. This record has the answer cut to a list, and a second
+  hand beside it.
+
+No study found that holds the self-defined phrase still in the English and Welsh stop-and-search files and compares by the officer's word. One search is a small net.

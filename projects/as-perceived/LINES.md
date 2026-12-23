@@ -18,3 +18,19 @@ does: sort people into five words in order to count them.
   and were followed before the page was finished.
 
 *Failure check (KsK T6):* own dangers named, three consequences. **Not triggered.**
+
+---
+
+# T6, entry 2 (session 2), again on this practice's own hand
+
+- **Rigid line, drawn by me.** My plan for the figure, and the registered *carried*, had a scale running from 0 to 1: at 0 the people whose two words are both White, at 1 those whose two words are both Black, and everyone who says *and* placed as a fraction
+  of the way. It is a clear figure. It is also the oldest arrangement there is of these words, with White as the origin and people in between measured in parts. **Consequence:** it was not drawn; the lines are in searches per 100, with
+  no origin, and the order of the words changes from line to line as the counts have it. The fraction is still in `session2.json` under the name *carried*, because it was registered.
+- **Clarity.** "Carried" says that a word carries a difference. Nothing here shows that. **Consequence:** the word is not on the page; it says *goes with*, and *not why*.
+- **Clarity, the good sentence.** *The search goes with the officer's word more than with the person's*: I had registered that as P9, and only one half of the test with it. **Consequence:** the officer's word was held still as well, the person's own word turned out to go with the search
+  too, and the page says stairs.
+- **Fear.** P8 failed at 2.90 against 3, and a neighbouring phrase would have passed at 4.7. The pull to let it pass was plain, because it is the question with the most at stake. It is counted as failed, and the page says "not shown".
+- **Power.** 1,892 searches found no like and drop out: people in small forces, at rare ages. A method that needs a double for everybody loses those who have none. Said among the limits; no remedy found.
+- **Abolition.** Watched for since entry 1. The detour that weakened the first sentence was taken before the page was written. Not seen.
+
+*Failure check (KsK T6):* two rounds, both on this hand; three consequences tonight. **Not triggered.**

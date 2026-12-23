@@ -1001,19 +1001,22 @@ const PAGES = [
   {
     // project 29, session 1 (2026-12-23 Berlin): the study page "As Perceived", built by projects/as-perceived/build.py from session1.json,
     // explore1.json, explore1b.json and check1.json. Eighteen phrases with twenty written words each; two SVG figures with titled marks
-    // (34 forces; 391 force-years); two tables (ten predictions; the closed table of counts); six sections.
+    // (34 forces; 391 force-years); two tables (ten predictions; the closed table of counts); six sections. Session 2 (2026-12-24): one more
+    // SVG figure (six questions, two dots and two ticks each, all titled), a table of eleven predictions, two more sections.
     path: 'projects/as-perceived/index.html',
     probe: () => ({
       phrases: document.querySelectorAll('li.ph').length,
       words: document.querySelectorAll('.wrote span').length,
       forces: document.querySelectorAll('#forces circle title').length,
       years: document.querySelectorAll('#silence circle title').length,
+      dots: document.querySelectorAll('#steps circle title').length,
+      ticks: document.querySelectorAll('#steps line title').length,
       trs: document.querySelectorAll('main table tr').length,
       sections: document.querySelectorAll('main h2').length,
       fits: document.documentElement.scrollWidth <= innerWidth,
       min_font: Math.min(...[...document.querySelectorAll('main p, main li')].map((e) => parseFloat(getComputedStyle(e).fontSize))),
     }),
-    ok: (r) => r.phrases === 18 && r.words === 360 && r.forces === 34 && r.years === 391 && r.trs === 30 && r.sections === 6 && r.fits && r.min_font >= 11,
+    ok: (r) => r.phrases === 18 && r.words === 360 && r.forces === 34 && r.years === 391 && r.dots === 12 && r.ticks === 12 && r.trs === 42 && r.sections === 8 && r.fits && r.min_font >= 11,
   },
 ];
 
