@@ -1,0 +1,54 @@
+{
+ "2026-10": {
+  "url": "https://data.police.uk/data/archive/2026-10.zip",
+  "bytes": 1732978348,
+  "last_modified": "Tue, 08 Dec 2026 15:07:53 GMT",
+  "members_in_archive": 4490,
+  "stop_and_search_files": 1420,
+  "files_used": 1420,
+  "months_used": [
+   "2023-11",
+   "2026-10"
+  ],
+  "sha256_of_sorted_file_hashes": "9b2f034faaa1e26c7b2c4fe713ffadec7c96e3468e1491ab2fdf20c6cd7fb5b8"
+ },
+ "2023-11": {
+  "url": "https://data.police.uk/data/archive/2023-11.zip",
+  "bytes": 1702981429,
+  "last_modified": "Mon, 02 Jun 2025 11:49:50 GMT",
+  "members_in_archive": 4448,
+  "stop_and_search_files": 1385,
+  "files_used": 1355,
+  "months_used": [
+   "2020-12",
+   "2023-10"
+  ],
+  "sha256_of_sorted_file_hashes": "a6c14cc033bf037aed7967dd7184c4912317527ce2d9321a864c6593082d36a8"
+ },
+ "2020-11": {
+  "url": "https://data.police.uk/data/archive/2020-11.zip",
+  "bytes": 1668530338,
+  "last_modified": "Mon, 02 Jun 2025 11:40:24 GMT",
+  "members_in_archive": 4686,
+  "stop_and_search_files": 1564,
+  "files_used": 1564,
+  "months_used": [
+   "2017-12",
+   "2020-11"
+  ],
+  "sha256_of_sorted_file_hashes": "9fcac0ca21d1a85178f5b8619645d539bdb18fc15e23cb2817caf509ad082445"
+ },
+ "2017-11": {
+  "url": "https://data.police.uk/data/archive/2017-11.zip",
+  "bytes": 1526232767,
+  "last_modified": "Mon, 02 Jun 2025 11:31:30 GMT",
+  "members_in_archive": 4576,
+  "stop_and_search_files": 1433,
+  "files_used": 1433,
+  "months_used": [
+   "2014-12",
+   "2017-11"
+  ],
+  "sha256_of_sorted_file_hashes": "3cefbf4d65230a5818d1e348f7e66fefe6efb9b6b2aee80545c78364da182e65"
+ }
+}
