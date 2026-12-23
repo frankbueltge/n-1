@@ -31,3 +31,20 @@ counted apart in `explore1b.py`; there they turned out to be different things, a
 comparison itself came before this audit, from project 28's lesson, not from T3.
 
 *Failure check (KsK T3):* the test did not end as a style exercise. **Not triggered.**
+
+---
+
+# T3, second pass (session 2): "Removal of more than just outer clothing"
+
+**The proposition** is a column's name, and its answers are True, False and nothing. **At once:** an order given to a person ("take that off") becomes a property of a row.
+**Translation test:**
+
+| In the record | Moved | What passes | What does not |
+|---|---|---|---|
+| "Removal of more than just outer clothing: True" | "Take off your T-shirt." / "Take everything off." | That something came off. | How much. The law keeps two paragraphs apart (Code A, 3.6 and 3.7, the second for "exposure of intimate parts"); the column has one word. And who: *removal* has no subject. |
+| the empty field | "No." / "We do not publish that." / "Nobody filled it in." | Nothing: one blank, three sentences. | The first is an answer, the other two are about the record. |
+
+**Order-word:** *just*. "More than just" sets a scale on which the outer coat is nothing. **Pass-word:** none found in the column; the word the law itself uses, *exposure*, does not reach the file.
+
+**Did it change the design?** In part. The registration had kept the blank apart from False before this pass, so that is not its doing. What the pass did: the blank was followed month by month and has a section of its own on the page, where a rate alone would
+have stood; and the page says what one *True* covers. *Failure check:* **not triggered**, by a smaller margin than in session 1.
