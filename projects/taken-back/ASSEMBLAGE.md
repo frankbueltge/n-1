@@ -14,3 +14,16 @@
 silence. It lies in field 3, in a message type.
 
 **Did it touch a decision?** Yes. The question had been what a cancel admits (field 2 alone). Putting the text beside the type made me compare every cancel with the warning it takes back, which was not registered, and the comparison is the page's fourth section and its opening. Not triggered.
+
+## Session 2 — 2026-12-24
+
+- **Field 1, bodies: what is done.** People behind locked doors, waiting, for as long as nobody says otherwise. An officer who fills in a second form when the operation ends. Towers that fall silent at the hour that was set, whether or not anything has ended.
+- **Field 2, statements: what is said.** The order gains a second half. "Stay inside" is one act; "until officials say it is safe" is another, and it binds the speaker, not the hearer. 564 of 8,447 orders contain it. It is the only place in this archive where an office says what it will do.
+- **Field 3, territorialisations.** The form. Ten orders went out with its blanks open: the place was missing, the hour was missing, "Effective until further notice" was there. What looks like a promise of somebody can be a line of the template. Beside it stand the two types *Alert* and *Cancel*, as in session 1, and the hour at which an order runs out: 599 orders say it aloud,
+  and after those the word came least often (4 of 100), perhaps because the hour does the speaking.
+- **Field 4, cutting edges.** Twelve cases in which both halves of the promise were carried out in words and the connection was not made. And the other direction: 248 alarms after which the word did come. The line of flight is not the silence. It is the sentence that binds its speaker, once it is meant.
+
+**Movement between fields.** From field 3 to field 2: a preset line becomes an utterance the moment a phone shows it, whoever wrote it, and somebody waits by it. From field 2 to field 1: the promise holds bodies in place longer than the order does, because the order runs out on the towers and the promise does not. From field 1 back to field 3: the operation is over, the officer
+writes it down, and the type *Cancel* takes the sentence out of field 2 again.
+
+**Did it touch a decision?** Yes. The registration asked whether the word came. Separating the two halves of the order made me cross the sentences in the cancels with the orders that wait, which was not registered; the twelve are the result, and they are what session 3 has in hand. Not triggered.

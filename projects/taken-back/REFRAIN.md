@@ -14,3 +14,15 @@
   - A fourth, Hawaii, was never a candidate for the first line: it is the case everybody knows, and it is the exception, because there the second message came.
 - **Sobriety.** One count, one check, three figures, one table of kinds. A picture of a phone was considered and left out. The unsent sentence is set in outline, which costs one line of style.
 - **Failure check.** The aspects are not in a row; the test prevented one opening, moved one and placed one. Not triggered.
+
+## Entry 2 — session 2, 2026-12-24
+
+- **What repeats here.** "Until further notice", "until officials say it is safe": 564 times. The formula is a refrain of its own inside the alarm. It does not mark a place, it marks a length of time, and leaves it open.
+- **Aspects, together.** *Hold* dominates now: the formula steadies people where they are by telling them that somebody will come back to them. *Home* is still the locked door. *Opening* stands inside the same sentence, promised and dated by nothing.
+- **Component of passage.** Session 1 named the message type. It is confirmed, and a second one comes to it: the word *until*. It is the hinge on which hold turns into opening, and it only turns if somebody speaks.
+- **Opening test, on this project's own page.** Three candidates.
+  1. *54 against 19:* the promise is kept more often than I had predicted. Offered itself as a new first line, because it corrects me. Placed in the third section: a comparison is not where a person who waited would enter.
+  2. *The order with open blanks:* the strangest document of the session, and close to a joke at the cost of seven offices. **Prevented** as an opening; it stands in the second section, one quotation long.
+  3. *The pair of session 1:* it was a single find. Now it is one of twelve. **The page still opens here**, and what the test shifts is its weight: the text no longer has to ask whether this was an oddity.
+- **Sobriety.** Two new figures, two tables, one of them folded away with the predictions of session 1. A timeline of the twelve was considered and left out: eleven numbers in a sentence say it. Session 1's fifth section went into two sentences.
+- **Failure check.** The aspects are named together, in one sentence of an order. The test prevented one opening, placed one lower and left one standing with another weight. Not triggered.
