@@ -26,3 +26,17 @@
   3. *The pair of session 1:* it was a single find. Now it is one of twelve. **The page still opens here**, and what the test shifts is its weight: the text no longer has to ask whether this was an oddity.
 - **Sobriety.** Two new figures, two tables, one of them folded away with the predictions of session 1. A timeline of the twelve was considered and left out: eleven numbers in a sentence say it. Session 1's fifth section went into two sentences.
 - **Failure check.** The aspects are named together, in one sentence of an order. The test prevented one opening, placed one lower and left one standing with another weight. Not triggered.
+
+## Entry 3 — session 3, 2026-12-24
+
+- **What repeats here.** Twelve times the same scene: an order, a room, a door. And within it the days, which come round faster and faster once an hour and a half has gone by.
+- **Aspects, together.** *Home* is the room, and it is the same in all twelve, although in one the visitor has left home. *Hold* is the light at the edges of the door, the one thing in the room that changes. *Opening* is the door. All three are in one picture from the first second.
+- **Component of passage.** The light. It crosses the threshold in the direction the visitor may not, and it is the only thing from the record that does.
+- **Opening test, on the work.** Its plainest object so far. *ATP 311: one opens at a point one has made oneself, not where the old forces press.* Four candidates for how the door comes to be opened.
+  1. *By itself, when the word is written.* **Prevented.** That is the message that did not come.
+  2. *A sign in the room: a change of light, a sound, a button that appears.* **Prevented,** and it was the most tempting, because without it many visitors will open too early and may think that nothing is there. It would be the all-clear by another road.
+  3. *After a set time, for everybody.* That is what the towers do. Prevented.
+  4. *By the visitor, at any minute, for a reason of their own or none.* **Placed.** The door is not locked, and the page says so before anything else about it.
+  - And the page's own first line: *No warning is in force.* It stood in the small print and was moved to the top. A work about orders has to close one door first, the one by which somebody could take it for an order.
+- **Sobriety.** One room, one door, two buttons. There is no clock, since a line of text says how long one has been inside. The voice stayed, because without it the sentence would be a caption.
+- **Failure check.** The aspects are in one picture. The test prevented three openings, placed one and moved a line. Not triggered.

@@ -1042,9 +1042,9 @@ const PAGES = [
     ok: (r) => r.n === 30 && r.buttons === 19 && r.trs === 19 && r.held && r.empty && r.read && r.at === 1 && r.near && r.fits && r.min_font >= 11,
   },
   {
-    // project 30, sessions 1 and 2 (2026-12-24 Berlin): the study page "Taken Back", built by projects/taken-back/build.py from the results of both sessions.
+    // project 30, sessions 1 to 3 (2026-12-24 Berlin): the study page "Taken Back", built by projects/taken-back/build.py from the results of all three.
     // The two sentences of the opening; five SVG figures (two curves by quarter hours; seven kinds of danger, two dots each; a bar of three parts; 341 orders,
-    // a dark and a light line each; 21 marks for corrections within the hour, Hawaii's thick); five sentences from cancels; five tables, two of them folded; ten sections.
+    // a dark and a light line each; 21 marks for corrections within the hour, Hawaii's thick); five sentences from cancels; five tables, two of them folded; eleven sections.
     path: 'projects/taken-back/index.html',
     probe: () => ({
       messages: document.querySelectorAll('.msg').length,
@@ -1061,7 +1061,30 @@ const PAGES = [
       fits: document.documentElement.scrollWidth <= innerWidth,
       min_font: Math.min(...[...document.querySelectorAll('main p, main li')].map((e) => parseFloat(getComputedStyle(e).fontSize))),
     }),
-    ok: (r) => r.messages === 2 && r.curves === 2 && r.dots === 14 && r.parts === 3 && r.on === 341 && r.off === 341 && r.marks === 21 && r.hawaii === 1 && r.sentences === 5 && r.trs === 47 && r.sections === 10 && r.fits && r.min_font >= 11,
+    ok: (r) => r.messages === 2 && r.curves === 2 && r.dots === 14 && r.parts === 3 && r.on === 341 && r.off === 341 && r.marks === 21 && r.hawaii === 1 && r.sentences === 5 && r.trs === 47 && r.sections === 11 && r.fits && r.min_font >= 11,
+  },
+  {
+    // project 30, session 3 (2026-12-24 Berlin): the work Until Somebody Says So, built by works/until-somebody-says-so/build.py. Twelve orders.
+    // For each: a minute before the word the door shows that nobody has said it, a minute after it the word itself, letter for letter from the page's data;
+    // at the end of the wait the phone lights up or stays dark. drawn: the canvas is not one flat colour, the pictures of the room have loaded.
+    path: 'works/until-somebody-says-so/index.html',
+    probe: async () => {
+      const wait = (ms) => new Promise((ok) => setTimeout(ok, ms)), R = window.room, word = document.querySelector('#word p'), say = document.getElementById('say');
+      const first = document.querySelector('#intro p').textContent, canvas = !document.getElementById('gl').hidden;
+      const text = (o) => o.replaceAll('\u2588', ''); let early = 0, late = 0, lit = 0, dark = 0, inDoor = 0;
+      for (let n = 0; n < R.O.length; n++) {
+        const o = R.O[n];
+        R.go(n, o.min - 1); R.open(); if (word.textContent === 'Nobody has said it yet.') early++;
+        R.go(n, o.min + 1); R.open(); if (word.textContent === text(o.word)) late++;
+        const p = word.parentElement; if (word.scrollHeight <= p.clientHeight + 1 && word.scrollWidth <= p.clientWidth + 1) inDoor++;
+        R.go(n, o.min + (o.next ? o.next[0] * 1440 : 70 * 1440) + 1); await wait(120);
+        if (o.next ? /lights up/.test(say.textContent) : /still dark/.test(say.textContent)) o.next ? lit++ : dark++;
+      }
+      return { first, canvas, orders: R.O.length, early, late, inDoor, lit, dark, doors: document.querySelectorAll('#doors button[aria-label]').length, listed: document.querySelectorAll('main ol.tw > li').length,
+        fits: document.documentElement.scrollWidth <= innerWidth, bar: document.getElementById('bar').scrollWidth <= innerWidth,
+        min_font: Math.min(...[...document.querySelectorAll('main p, #say, #intro p, #order p')].map((e) => parseFloat(getComputedStyle(e).fontSize))) };
+    },
+    ok: (r) => r.first === 'No warning is in force.' && r.canvas && r.orders === 12 && r.early === 12 && r.late === 12 && r.inDoor === 12 && r.lit === 7 && r.dark === 5 && r.doors === 12 && r.listed === 12 && r.fits && r.bar && r.min_font >= 11,
   },
 ];
 
@@ -1092,7 +1115,7 @@ const PAGES = [
         // 2026-11-24 (night 118): server-free mode. A local static server was refused in this session's container; with ROOT set
         // (the repository root on disk) every request under BASE is answered from the file it names, so the same probes run.
         const fs = require('fs'), path = require('path');
-        const types = { '.html': 'text/html', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml' };
+        const types = { '.html': 'text/html', '.json': 'application/json', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.mp3': 'audio/mpeg' };
         await page.route(`${BASE}/**`, (r) => {
           let f = path.join(process.env.ROOT, decodeURIComponent(new URL(r.request().url()).pathname));
           if (f.endsWith('/')) f += 'index.html';
