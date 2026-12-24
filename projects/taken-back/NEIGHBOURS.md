@@ -57,3 +57,27 @@ Searched again (744 entries, sha256 `195675c3ef25…`, unchanged) for unsent, un
 ### Daylight, provisional
 
 No work found that is made of an official all-clear, sent or unsent. To be argued at a work, not here.
+
+## Session 3 (2026-12-24): a room, a door, a sentence behind it
+
+Searched before the registration: the Atlas and four web searches (standard mode). Everything below is known from search excerpts and descriptions, none of it from standing in it.
+
+### In the Atlas of Data Art
+
+Searched (744 entries, sha256 `195675c3ef25…`, unchanged) for door, shelter, curfew, waiting, lockdown, unsent. Nothing near.
+
+### Works outside the Atlas
+
+- **Bruce Nauman, *Get Out of My Mind, Get Out of This Room*, 1968** (as excerpted) — an empty, lit room; from the walls a voice says the title over and over. **Nearest in form, and by opposition:** an order spoken into a room, there without end, here given once and never taken back. There the voice sends out, here it says that one may go.
+- **Robert Barry, *Closed Gallery*, 1969** (as excerpted) — invitations from three galleries, each saying that during the exhibition the gallery will be closed. **Nearest in move:** a door that stays shut because a sentence says so. There the sentence holds for exactly as long as it says.
+- **Kathleen Hancock, *The Waiting Room*** (as excerpted) — made around a vaccination centre and the quarter of an hour one sat there. Near in state: waiting because one has been told to, in a room that is nobody's.
+- **Bill Balaskas, Aura Satz, CollectConnect** — see session 1. They stand as they stood there: nearest in subject, in what they do with a signal, and in what people made of a message to everybody.
+- **The Unsent Project and similar collections** — see session 2. There the writer kept the message back.
+
+### Studies
+
+- **Sutton and others**, see session 2: that the word is rare is their finding.
+
+### Daylight, argued at the work
+
+`works/until-somebody-says-so/WORK.md`. In one sentence: no work found lets a visitor wait under an order that was really sent, for as long as it lasted, and find the sentence that ended it on the side of the door that the order had closed.

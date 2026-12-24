@@ -27,3 +27,15 @@ silence. It lies in field 3, in a message type.
 writes it down, and the type *Cancel* takes the sentence out of field 2 again.
 
 **Did it touch a decision?** Yes. The registration asked whether the word came. Separating the two halves of the order made me cross the sentences in the cancels with the orders that wait, which was not registered; the twelve are the result, and they are what session 3 has in hand. Not triggered.
+
+## Session 3 — 2026-12-24
+
+- **Field 1, bodies: what is done.** A visitor sits in a room, a hand goes to a door or does not. Light falls in, the lamp goes on, days pass. In the material: people who stayed where they were, about whom the archive says nothing.
+- **Field 2, statements: what is said.** Three sentences meet at the door. The order, sent. The word, written. And one that is this practice's own, *Nobody has said it yet*, which is true until the minute and false from then on. All three have the form of an announcement; only one was announced.
+- **Field 3, territorialisations.** The door, which the order turns from a thing one goes through into a border. The hour the towers were set to, which let the order run on for another hour, in the middle case, after the word was written. The blanks: all equally long, so that they mark that something stood there and not what.
+- **Field 4, cutting edges.** The visitor's hand. The order has no line of flight in it, and the cancel's words have none either, because no one is sent them. The only way from the one to the other goes through an act that neither of them provides for.
+
+**Movement between fields.** The word waits in field 2 without effect until a body in field 1 does what field 2 forbids; and then it says that this is allowed. It takes effect backwards.
+
+**Did it touch a decision?** Yes. The registration says "until that phone lights up again" and counts the office's next message. *Says* and *does* apart: the office says something somewhere; a phone lights up at a place. Putting the two in different fields showed that the count was of the first and the sentence of the second. `place3.py` was
+written for that, and the page's ending changed for all twelve (`JOURNAL.md`). Not triggered.

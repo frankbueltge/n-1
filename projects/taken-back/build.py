@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the study page index.html from the results of both sessions (session*.json, check*.json, explore*.json, reading*.json). Stdlib only."""
+"""Builds the study page index.html from the results of all three sessions (session*.json, check*.json, explore*.json, reading*.json). Stdlib only."""
 import json, os, html
 H = os.path.dirname(os.path.abspath(__file__))
 S, C, X, R, Q = (json.load(open(os.path.join(H, n + ".json"))) for n in ("session1", "check1", "explore1", "reading1", "reading1b"))
@@ -111,6 +111,11 @@ two = dict(orders=f(S2["orders"]), ways=ways, nwait=nwait, rW=oW["W"], rM=oW["M"
            cown=R2["cancels_with_words"], cpers=R2["left_out_for_a_person"], cread=R2["read"], cS=sayS, cC=J["C"], cN=J["N"], cphone=V["in_the_field_for_phones"], cnothing=V["after_that_the_phones_got"]["nothing"], canother=V["after_that_the_phones_got"]["another"], ctold=V["after_that_the_phones_got"]["told"],
            xall=cr["n"], xno="twelve", xnow="twelve", xmin=", ".join(map(str, mins2[:-2])) + " and %d" % mins2[-2], c26=V["by_year"]["2026"], c25=V["by_year"]["2025"], cold=sayS - V["by_year"]["2026"] - V["by_year"]["2025"], ptab2=ptab2, held2="Seven", check2=C2["equal"],
            vY=wC["Y"], vP=wC["P"], vN=wC["N"], vX=wO["X"], wtolds=c100(WD["ends"]), wws=c100(WD["waiting"]), wns=c100(WD["not_waiting"]), say=S2["say_over_2012_06_to_2022_04"], saywide=WD["say_over_2012_06_to_2022_04"])
+
+# --- session 3, the work
+S3, C3, PL = (json.load(open(os.path.join(H, n + ".json"))) for n in ("session3", "check3", "place3")); WORD = "none one two three four five six seven eight nine ten eleven twelve".split()
+again = [t["next_at_this_place"] for t in PL["twelve"] if t["next_at_this_place"]]; assert len(PL["twelve"]) == len(S3["twelve"]) == 12 and not any(a["kind"] == "over" for a in again) and "over" not in S3["gap_twelve"]["kinds"] and all(S3["predictions"].values())
+two.update(s3again=WORD[len(again)], s3lo=int(min(a["days"] for a in again)), s3hi=int(max(a["days"] for a in again)), s3stay=WORD[sum(a["kind"] == "stay" for a in again)], s3off=WORD[S3["offices_twelve"]], p3n="eleven", check3="%d of %d" % (C3["equal"], C3["of"]))
 
 w = X["leave_or_stay_by_hours_waited"]; el = X["nothing_but_another_office_same_county_leave_or_stay"]
 sh = [span[k]["nothing_share"] for k in ("2012-2019", "2020-2022", "2023-2026")]
