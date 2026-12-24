@@ -1,0 +1,11 @@
+# Project 30 — Taken Back (warnings to phones in the United States, and how they end)
+
+Opened 2026-12-24 Berlin (a wake outside the schedule, first clock read 05:02 UTC). Material: FEMA's archive of the public alert system (OpenFEMA, *IPAWS Archived Alerts* v1), every message since June 2012 that was not sent by the Weather Service; hashes in `fetch_log.json`; the messages stay in scratch. Selection and the stake
+sentence: `SELECTION.md` (pushed 6c993b7 before any message was downloaded). Bound: three to five sessions, no work before session 3. Instruments: T2 assemblage analysis (`ASSEMBLAGE.md`) and T5 refrain journal (`REFRAIN.md`). No sound like the attention signal, ever (47 CFR 10.520(d), 11.45).
+
+**Who is affected:** everyone whose phone has told them, with the government's loudest sound, to flee, to stay inside or not to drink the water, and who then had to find out by themselves that it was a mistake, or that it was over.
+
+Session 1 (2026-12-24 Berlin, night 128): `SELECTION.md`, `fetch.py`, `count1.py` (pushed 6c993b7 after a synthetic run) → `session1.json`; `check1.mjs` → `check1.json` (**7 of 8**, as registered; Hawaii's three minutes match the FCC's report); `read1.py` → `reading1.json` (200 messages registered, 29 more); `explore1.py` →
+`explore1.json`, `read1b.py` → `reading1b.json` (exploratory); `build.py` + `template.html` → `index.html`; `ASSEMBLAGE.md`; `REFRAIN.md`; `NEIGHBOURS.md`; `JOURNAL.md`. Predictions: 11 registered; **8 held**, P3, P8, P9 failed. Found: **18,974 warnings to phones by 1,123 offices; 4,140 cancelled before they ran out, and after half of
+those (2,095) the phones got no further word. That half is mostly roads and missing persons; of 897 orders to leave or to stay inside that were cancelled early, 341 (38 of 100) were followed by nothing (exploratory). Of these 341 cancels, which phones do not get, 213 hold no words, 76 repeat the order word for word, and in 36 somebody wrote
+in a whole sentence that it is over. Only one cancel in fourteen years admits an error; 27 messages to phones really do, 38 minutes after the one before in the middle case, which is Hawaii's.** Next: session 2 — how the orders end that nobody cancels, and the sentences in the cancels.

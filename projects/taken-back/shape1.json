@@ -1,0 +1,56 @@
+{
+ "day": "2022-06-15",
+ "count": 1787,
+ "rows": 1000,
+ "paths": {
+  "[].id:str": 1000,
+  "[].identifier:str": 1000,
+  "[].sender:str": 1000,
+  "[].sent:str": 1000,
+  "[].status:str": 1000,
+  "[].msgType:str": 1000,
+  "[].cogId:int": 1000,
+  "[].references:str": 1000,
+  "[].note:str": 1000,
+  "[].info[].eventCode[].valueName:str": 2034,
+  "[].info[].eventCode[].value:str": 2034,
+  "[].info[].parameter[].valueName:str": 10492,
+  "[].info[].parameter[].value:str": 10492,
+  "[].info[].area[].areaDesc:str": 1025,
+  "[].info[].area[].geocode[]:str": 10135,
+  "[].info[].language:str": 1025,
+  "[].info[].category:str": 1025,
+  "[].info[].event:str": 1025,
+  "[].info[].responseType:str": 1020,
+  "[].info[].urgency:str": 1025,
+  "[].info[].severity:str": 1025,
+  "[].info[].certainty:str": 1025,
+  "[].info[].effective:str": 1024,
+  "[].info[].onset:str": 1010,
+  "[].info[].expires:str": 1025,
+  "[].info[].senderName:str": 1025,
+  "[].info[].headline:str": 1025,
+  "[].info[].description:str": 1022,
+  "[].info[].instruction:str": 753,
+  "[].info[].web:str": 1009,
+  "[].info[].audience:str": 4
+ },
+ "senders": [
+  [
+   "w-nws.webmaster@noaa.gov",
+   986
+  ],
+  [
+   "(others: many are a person's work address, not written here)",
+   14
+  ]
+ ],
+ "statuses": {
+  "Actual": 1000
+ },
+ "types": {
+  "Update": 449,
+  "Alert": 448,
+  "Cancel": 103
+ }
+}
