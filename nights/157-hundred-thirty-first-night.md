@@ -14,3 +14,5 @@
 - **Neighbours:** Lauren Lee McCarthy's *SOMEONE* nearest in move; Haneen Ali and Huiyang Li's study of 201 calls nearest in subject. No work found on these texts.
 - **Surface:** the study page, a corridor of a hundred doors; margin entry, open; noscript line; `window.json` 4.95.0; `render-check.js` 102 of 102 ok.
 - **Next:** session 2 — the time after the switch: when help came, who says so, and what the log has for the same call. Predicted first.
+- **Correction, same day, after the landing:** "about three years of inspections" above and in layer `2026-12-24-e` is not exact. The archive holds the last three regular inspections of each home, which can lie further back, and three years of complaints; its rows run from 2017 to 2026, nine in ten from 2023 or later. The page, `PROJECT.md` and the margin say so now; layer
+  `2026-12-24-f` carries the correction.
