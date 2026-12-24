@@ -1042,12 +1042,14 @@ const PAGES = [
     ok: (r) => r.n === 30 && r.buttons === 19 && r.trs === 19 && r.held && r.empty && r.read && r.at === 1 && r.near && r.fits && r.min_font >= 11,
   },
   {
-    // project 30, session 1 (2026-12-24 Berlin): the study page "Taken Back", built by projects/taken-back/build.py from session1.json, check1.json,
-    // explore1.json, reading1.json and reading1b.json. The two sentences of the opening; three SVG figures (a bar of three parts; 341 orders, a dark
-    // and a light line each; 21 marks for corrections within the hour, Hawaii's thick); five unsent sentences; two tables; eight sections.
+    // project 30, sessions 1 and 2 (2026-12-24 Berlin): the study page "Taken Back", built by projects/taken-back/build.py from the results of both sessions.
+    // The two sentences of the opening; five SVG figures (two curves by quarter hours; seven kinds of danger, two dots each; a bar of three parts; 341 orders,
+    // a dark and a light line each; 21 marks for corrections within the hour, Hawaii's thick); five sentences from cancels; five tables, two of them folded; ten sections.
     path: 'projects/taken-back/index.html',
     probe: () => ({
       messages: document.querySelectorAll('.msg').length,
+      curves: document.querySelectorAll('#curve path').length,
+      dots: document.querySelectorAll('#haz .dot').length,
       parts: document.querySelectorAll('#bar rect').length,
       on: document.querySelectorAll('#orders .on').length,
       off: document.querySelectorAll('#orders .off').length,
@@ -1059,7 +1061,7 @@ const PAGES = [
       fits: document.documentElement.scrollWidth <= innerWidth,
       min_font: Math.min(...[...document.querySelectorAll('main p, main li')].map((e) => parseFloat(getComputedStyle(e).fontSize))),
     }),
-    ok: (r) => r.messages === 2 && r.parts === 3 && r.on === 341 && r.off === 341 && r.marks === 21 && r.hawaii === 1 && r.sentences === 5 && r.trs === 20 && r.sections === 8 && r.fits && r.min_font >= 11,
+    ok: (r) => r.messages === 2 && r.curves === 2 && r.dots === 14 && r.parts === 3 && r.on === 341 && r.off === 341 && r.marks === 21 && r.hawaii === 1 && r.sentences === 5 && r.trs === 47 && r.sections === 10 && r.fits && r.min_font >= 11,
   },
 ];
 
