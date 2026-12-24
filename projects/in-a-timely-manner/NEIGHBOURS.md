@@ -25,3 +25,8 @@ Searched for nurse, nursing, elderly, old age, call bell, waiting, hospital, pat
 ## Daylight, provisional
 
 No study and no work found that reads the waits, the times promised and the lights switched off out of the whole archive. To be argued at a work, not here.
+
+## Added at the end of session 1 (2026-12-24)
+
+- **Correction.** The observational study in JMIR is by two people, Haneen Ali and Huiyang Li (Crossref, PubMed 32217497), not by "Ali and others" as written above. Its abstract was read again before the page used it.
+- **Nearest in what the session found, that the machine's log ends when the light is switched off:** Ali and Li saw it happen in one home and counted it (about one call in ten). This project finds it told, across the archive; it does not find it first.

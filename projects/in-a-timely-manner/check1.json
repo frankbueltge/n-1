@@ -1,0 +1,146 @@
+{
+ "tool": "check1.mjs, over the workbooks",
+ "tests": [
+  {
+   "name": "rows and grades",
+   "mine": 418221,
+   "theirs": 418221,
+   "off_pct": 0,
+   "held": true
+  },
+  {
+   "name": "reports with the button",
+   "mine": 29059,
+   "theirs": 29059,
+   "off_pct": 0,
+   "held": true
+  },
+  {
+   "name": "out of reach",
+   "mine": 5253,
+   "theirs": 5253,
+   "off_pct": 0,
+   "held": true
+  },
+  {
+   "name": "switched off",
+   "mine": 2216,
+   "theirs": 2216,
+   "off_pct": 0,
+   "held": true
+  },
+  {
+   "name": "reports with a told wait",
+   "mine": 4554,
+   "theirs": 4549,
+   "off_pct": 0.11,
+   "held": true
+  },
+  {
+   "name": "distinct waits with a number",
+   "mine": 15030,
+   "theirs": 15023,
+   "off_pct": 0.05,
+   "held": true
+  },
+  {
+   "name": "share of an hour or more",
+   "mine": 32.71,
+   "theirs": 33.28,
+   "off_pct": -1.71,
+   "held": true
+  },
+  {
+   "name": "expected times",
+   "mine": 2108,
+   "theirs": 2110,
+   "off_pct": -0.09,
+   "held": true
+  },
+  {
+   "name": "middle told wait",
+   "mine": 32,
+   "theirs": 33,
+   "off_pct": -3.03,
+   "held": false
+  },
+  {
+   "name": "middle expected time",
+   "mine": 10,
+   "theirs": 10,
+   "off_pct": 0,
+   "held": true
+  }
+ ],
+ "held": 9,
+ "of": 10,
+ "raw": {
+  "rows": 418221,
+  "grades": {
+   "J": 6419,
+   "F": 28972,
+   "C": 4373,
+   "D": 265277,
+   "E": 92821,
+   "G": 12709,
+   "L": 577,
+   "K": 1876,
+   "B": 4752,
+   "I": 18,
+   "H": 427
+  },
+  "button": 29059,
+  "reach": 5253,
+  "off": 2216,
+  "told_rows": 4554,
+  "told": 15030,
+  "told_median": 32,
+  "ge60": 4917,
+  "expected": 2108,
+  "expected_median": 10
+ },
+ "mended": {
+  "rows": 418221,
+  "grades": {
+   "J": 6419,
+   "F": 28972,
+   "C": 4373,
+   "D": 265277,
+   "E": 92821,
+   "G": 12709,
+   "L": 577,
+   "K": 1876,
+   "B": 4752,
+   "I": 18,
+   "H": 427
+  },
+  "button": 29059,
+  "reach": 5200,
+  "off": 2093,
+  "told_rows": 4366,
+  "told": 14479,
+  "told_median": 30,
+  "ge60": 4549,
+  "expected": 2051,
+  "expected_median": 10
+ },
+ "second_source": {
+  "rows": 418221,
+  "grades": {
+   "J": 6419,
+   "F": 28972,
+   "C": 4373,
+   "D": 265277,
+   "E": 92821,
+   "L": 577,
+   "G": 12709,
+   "K": 1876,
+   "B": 4752,
+   "I": 18,
+   "H": 427
+  },
+  "a_to_f_pct": 94.73,
+  "here_pct": 94.73,
+  "held": true
+ }
+}

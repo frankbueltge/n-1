@@ -1,0 +1,18 @@
+{
+ "bed": {
+  "sentence": "Someone comes in turns the light off and says they will come back to put me in bed, but no one has done it.",
+  "reports": 1
+ },
+ "lift": {
+  "sentence": "I put the light on, and they come in here turn it off and say they will be right back with the lift and another CNA, but it takes a while.",
+  "reports": 1
+ },
+ "forget": {
+  "sentence": "it feels like the call lights are on and they forget about you.",
+  "reports": 1
+ },
+ "aide": {
+  "sentence": "I am the only aide here, this is as good as it gets.",
+  "reports": 2
+ }
+}

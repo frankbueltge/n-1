@@ -1064,6 +1064,23 @@ const PAGES = [
     ok: (r) => r.messages === 2 && r.curves === 2 && r.dots === 14 && r.parts === 3 && r.on === 341 && r.off === 341 && r.marks === 21 && r.hawaii === 1 && r.sentences === 5 && r.trs === 47 && r.sections === 11 && r.fits && r.min_font >= 11,
   },
   {
+    // project 31, session 1 (2026-12-24 Berlin): the study page "In a Timely Manner", built by projects/in-a-timely-manner/build.py.
+    // A hundred doors, 40 lit at 60 minutes; one light switched off: 39 lit, still 40 people waiting; after two hours 13; in the state of the logs no count of people.
+    // One figure of bars, told above and recorded below; four quoted sentences; thirteen predictions; nine sections.
+    path: 'projects/in-a-timely-manner/index.html',
+    probe: () => {
+      const lit = () => document.querySelectorAll('.d.on').length, out = () => document.getElementById('out').textContent, t = document.getElementById('t');
+      const doors = document.querySelectorAll('.d').length, first = lit(); document.getElementById('dark').click(); const off = lit(), said = out();
+      t.value = 120; t.dispatchEvent(new Event('input')); const late = lit(); t.value = 60; t.dispatchEvent(new Event('input'));
+      document.getElementById('ml').click(); const log = lit(), logSaid = out(); document.getElementById('mt').click();
+      return { doors, first, off, said, late, log, logSaid, up: document.querySelectorAll('#mirror .up').length, dn: document.querySelectorAll('#mirror .dn').length,
+        quotes: document.querySelectorAll('.said li').length, trs: document.querySelectorAll('#p1 tr').length, sections: document.querySelectorAll('main h2').length,
+        fits: document.documentElement.scrollWidth <= innerWidth,
+        min_font: Math.min(...[...document.querySelectorAll('main p, main li, main td')].map((e) => parseFloat(getComputedStyle(e).fontSize))) };
+    },
+    ok: (r) => r.doors === 100 && r.first === 40 && r.off === 39 && /40 people are still waiting/.test(r.said) && r.late === 13 && r.log === 16 && !/people/.test(r.logSaid) && r.up > 80 && r.dn > 100 && r.quotes === 4 && r.trs === 14 && r.sections === 9 && r.fits && r.min_font >= 11,
+  },
+  {
     // project 30, session 3 (2026-12-24 Berlin): the work Until Somebody Says So, built by works/until-somebody-says-so/build.py. Twelve orders.
     // For each: a minute before the word the door shows that nobody has said it, a minute after it the word itself, letter for letter from the page's data;
     // at the end of the wait the phone lights up or stays dark. drawn: the canvas is not one flat colour, the pictures of the room have loaded.

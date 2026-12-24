@@ -1,0 +1,12 @@
+# Project 31 — In a Timely Manner (the call button in nursing homes, as inspectors' reports have it)
+
+Opened 2026-12-24 Berlin (a wake outside the schedule, first clock read 11:45 UTC). Material: the Centers for Medicare & Medicaid Services' *Full Statement of Deficiencies*, November 2026, the full text of every citation from about three years of inspections of nursing homes in the United States; size and hash in `fetch_log.json`; the texts stay in scratch. Selection and
+the stake sentence: `SELECTION.md` (pushed 1a5556a before the archive was downloaded). Bound: three to five sessions, no work before session 3. Instruments: T3 pragmatics audit (`AUDIT.md`) and T7 smooth/striated audit (`SPACES.md`). Rights: no home, town, state or date beside a sentence; a quotation is one sentence at most.
+
+**Who is affected:** the roughly 1.2 million people who live in nursing homes in the United States and cannot get to the toilet, to water or out of bed alone, and everybody who will one day press such a button.
+
+Session 1 (2026-12-24 Berlin, night 131): `SELECTION.md`, `fetch.py`, `count1.py`, `read1.py` (pushed 1a5556a after a made-up archive) → `fetch_log.json`, `shape1.json`, `session1.json`; `check1.mjs` → `check1.json` (**9 of 10**, as registered; the second source agrees to the second decimal); `reading1.json` (450 passages as registered, 90 more);
+`explore1.py` → `explore1.json` (exploratory); `words1.py` → `words1.json` (the quoted sentences, found letter for letter); `build.py` + `template.html` → `index.html`; `AUDIT.md`; `SPACES.md`; `NEIGHBOURS.md`; `JOURNAL.md`. Predictions: 13 registered; **8 held**, P1, P4, P5, P6, P13 failed. Found: **418,221 reports, 29,059 with the button; 15,023
+distinct waits with a number, the middle one 33 minutes, a third of them an hour or longer; where a report also says how long it should take, that is ten minutes in the middle case and the wait six times as long. 2,693 reports hold a wait of an hour or more, and 93 of 100 of them are graded "no actual harm". 2,216 say that the light was switched off and the help
+did not come, or not then (73 of 100 read say so clearly). Unforeseen: about four in ten of the waits are not told but copied from the homes' call logs. Apart (exploratory), 9,270 told waits have a middle of 40 minutes and fall on quarters and hours, 7,115 recorded ones a middle of 30. The log ends when the light is switched off.** Next: session 2 — what the
+reports know about the time after the switch: when help came, who says so, and what the log has for the same call.

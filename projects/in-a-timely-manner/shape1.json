@@ -1,0 +1,404 @@
+{
+ "files": [
+  "Full Texts of 2567 Statements of Deficiencies.pdf",
+  "text2567_20261101_cms_reg1.xlsx",
+  "text2567_20261101_cms_reg10.xlsx",
+  "text2567_20261101_cms_reg2.xlsx",
+  "text2567_20261101_cms_reg3.xlsx",
+  "text2567_20261101_cms_reg4.xlsx",
+  "text2567_20261101_cms_reg5a.xlsx",
+  "text2567_20261101_cms_reg5b.xlsx",
+  "text2567_20261101_cms_reg6.xlsx",
+  "text2567_20261101_cms_reg7.xlsx",
+  "text2567_20261101_cms_reg8.xlsx",
+  "text2567_20261101_cms_reg9.xlsx"
+ ],
+ "books": {
+  "text2567_20261101_cms_reg1.xlsx": {
+   "xl/worksheets/sheet1.xml": {
+    "header": [
+     "facility_name",
+     "facility_id",
+     "address",
+     "city",
+     "state",
+     "zip",
+     "inspection_date",
+     "RBS",
+     "deficiency_tag",
+     "scope_severity",
+     "complaint",
+     "standard",
+     "infctrl",
+     "IDR",
+     "IIDR",
+     "eventid",
+     "inspection_text"
+    ],
+    "rows": 22884,
+    "mapping": {
+     "home": 1,
+     "state": 4,
+     "date": 6,
+     "tag": 8,
+     "grade": 9,
+     "complaint": 10,
+     "standard": 11,
+     "event": 15,
+     "text": 16
+    }
+   }
+  },
+  "text2567_20261101_cms_reg10.xlsx": {
+   "xl/worksheets/sheet1.xml": {
+    "header": [
+     "facility_name",
+     "facility_id",
+     "address",
+     "city",
+     "state",
+     "zip",
+     "inspection_date",
+     "RBS",
+     "deficiency_tag",
+     "scope_severity",
+     "complaint",
+     "standard",
+     "infctrl",
+     "IDR",
+     "IIDR",
+     "eventid",
+     "inspection_text"
+    ],
+    "rows": 16517,
+    "mapping": {
+     "home": 1,
+     "state": 4,
+     "date": 6,
+     "tag": 8,
+     "grade": 9,
+     "complaint": 10,
+     "standard": 11,
+     "event": 15,
+     "text": 16
+    }
+   }
+  },
+  "text2567_20261101_cms_reg2.xlsx": {
+   "xl/worksheets/sheet1.xml": {
+    "header": [
+     "facility_name",
+     "facility_id",
+     "address",
+     "city",
+     "state",
+     "zip",
+     "inspection_date",
+     "RBS",
+     "deficiency_tag",
+     "scope_severity",
+     "complaint",
+     "standard",
+     "infctrl",
+     "IDR",
+     "IIDR",
+     "eventid",
+     "inspection_text"
+    ],
+    "rows": 20824,
+    "mapping": {
+     "home": 1,
+     "state": 4,
+     "date": 6,
+     "tag": 8,
+     "grade": 9,
+     "complaint": 10,
+     "standard": 11,
+     "event": 15,
+     "text": 16
+    }
+   }
+  },
+  "text2567_20261101_cms_reg3.xlsx": {
+   "xl/worksheets/sheet1.xml": {
+    "header": [
+     "facility_name",
+     "facility_id",
+     "address",
+     "city",
+     "state",
+     "zip",
+     "inspection_date",
+     "RBS",
+     "deficiency_tag",
+     "scope_severity",
+     "complaint",
+     "standard",
+     "infctrl",
+     "IDR",
+     "IIDR",
+     "eventid",
+     "inspection_text"
+    ],
+    "rows": 50811,
+    "mapping": {
+     "home": 1,
+     "state": 4,
+     "date": 6,
+     "tag": 8,
+     "grade": 9,
+     "complaint": 10,
+     "standard": 11,
+     "event": 15,
+     "text": 16
+    }
+   }
+  },
+  "text2567_20261101_cms_reg4.xlsx": {
+   "xl/worksheets/sheet1.xml": {
+    "header": [
+     "facility_name",
+     "facility_id",
+     "address",
+     "city",
+     "state",
+     "zip",
+     "inspection_date",
+     "RBS",
+     "deficiency_tag",
+     "scope_severity",
+     "complaint",
+     "standard",
+     "infctrl",
+     "IDR",
+     "IIDR",
+     "eventid",
+     "inspection_text"
+    ],
+    "rows": 42807,
+    "mapping": {
+     "home": 1,
+     "state": 4,
+     "date": 6,
+     "tag": 8,
+     "grade": 9,
+     "complaint": 10,
+     "standard": 11,
+     "event": 15,
+     "text": 16
+    }
+   }
+  },
+  "text2567_20261101_cms_reg5a.xlsx": {
+   "xl/worksheets/sheet1.xml": {
+    "header": [
+     "facility_name",
+     "facility_id",
+     "address",
+     "city",
+     "state",
+     "zip",
+     "inspection_date",
+     "RBS",
+     "deficiency_tag",
+     "scope_severity",
+     "complaint",
+     "standard",
+     "infctrl",
+     "IDR",
+     "IIDR",
+     "eventid",
+     "inspection_text"
+    ],
+    "rows": 40000,
+    "mapping": {
+     "home": 1,
+     "state": 4,
+     "date": 6,
+     "tag": 8,
+     "grade": 9,
+     "complaint": 10,
+     "standard": 11,
+     "event": 15,
+     "text": 16
+    }
+   }
+  },
+  "text2567_20261101_cms_reg5b.xlsx": {
+   "xl/worksheets/sheet1.xml": {
+    "header": [
+     "facility_name",
+     "facility_id",
+     "address",
+     "city",
+     "state",
+     "zip",
+     "inspection_date",
+     "RBS",
+     "deficiency_tag",
+     "scope_severity",
+     "complaint",
+     "standard",
+     "infctrl",
+     "IDR",
+     "IIDR",
+     "eventid",
+     "inspection_text"
+    ],
+    "rows": 56138,
+    "mapping": {
+     "home": 1,
+     "state": 4,
+     "date": 6,
+     "tag": 8,
+     "grade": 9,
+     "complaint": 10,
+     "standard": 11,
+     "event": 15,
+     "text": 16
+    }
+   }
+  },
+  "text2567_20261101_cms_reg6.xlsx": {
+   "xl/worksheets/sheet1.xml": {
+    "header": [
+     "facility_name",
+     "facility_id",
+     "address",
+     "city",
+     "state",
+     "zip",
+     "inspection_date",
+     "RBS",
+     "deficiency_tag",
+     "scope_severity",
+     "complaint",
+     "standard",
+     "infctrl",
+     "IDR",
+     "IIDR",
+     "eventid",
+     "inspection_text"
+    ],
+    "rows": 53271,
+    "mapping": {
+     "home": 1,
+     "state": 4,
+     "date": 6,
+     "tag": 8,
+     "grade": 9,
+     "complaint": 10,
+     "standard": 11,
+     "event": 15,
+     "text": 16
+    }
+   }
+  },
+  "text2567_20261101_cms_reg7.xlsx": {
+   "xl/worksheets/sheet1.xml": {
+    "header": [
+     "facility_name",
+     "facility_id",
+     "address",
+     "city",
+     "state",
+     "zip",
+     "inspection_date",
+     "RBS",
+     "deficiency_tag",
+     "scope_severity",
+     "complaint",
+     "standard",
+     "infctrl",
+     "IDR",
+     "IIDR",
+     "eventid",
+     "inspection_text"
+    ],
+    "rows": 37026,
+    "mapping": {
+     "home": 1,
+     "state": 4,
+     "date": 6,
+     "tag": 8,
+     "grade": 9,
+     "complaint": 10,
+     "standard": 11,
+     "event": 15,
+     "text": 16
+    }
+   }
+  },
+  "text2567_20261101_cms_reg8.xlsx": {
+   "xl/worksheets/sheet1.xml": {
+    "header": [
+     "facility_name",
+     "facility_id",
+     "address",
+     "city",
+     "state",
+     "zip",
+     "inspection_date",
+     "RBS",
+     "deficiency_tag",
+     "scope_severity",
+     "complaint",
+     "standard",
+     "infctrl",
+     "IDR",
+     "IIDR",
+     "eventid",
+     "inspection_text"
+    ],
+    "rows": 13458,
+    "mapping": {
+     "home": 1,
+     "state": 4,
+     "date": 6,
+     "tag": 8,
+     "grade": 9,
+     "complaint": 10,
+     "standard": 11,
+     "event": 15,
+     "text": 16
+    }
+   }
+  },
+  "text2567_20261101_cms_reg9.xlsx": {
+   "xl/worksheets/sheet1.xml": {
+    "header": [
+     "facility_name",
+     "facility_id",
+     "address",
+     "city",
+     "state",
+     "zip",
+     "inspection_date",
+     "RBS",
+     "deficiency_tag",
+     "scope_severity",
+     "complaint",
+     "standard",
+     "infctrl",
+     "IDR",
+     "IIDR",
+     "eventid",
+     "inspection_text"
+    ],
+    "rows": 64485,
+    "mapping": {
+     "home": 1,
+     "state": 4,
+     "date": 6,
+     "tag": 8,
+     "grade": 9,
+     "complaint": 10,
+     "standard": 11,
+     "event": 15,
+     "text": 16
+    }
+   }
+  }
+ },
+ "rows": 418221
+}
