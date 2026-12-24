@@ -74,7 +74,9 @@ def load(folder):
     rows, status = [], collections.Counter()
     for f in sorted(glob.glob(os.path.join(folder, "*.jsonl.gz"))):
         for line in gzip.open(f, "rt", encoding="utf8"):
-            r = json.loads(line); status[r["status"]] += 1
+            r = json.loads(line)
+            if "noaa.gov" in r["sender"].lower(): status["(Weather Service, other sender)"] += 1; continue
+            status[r["status"]] += 1
             if r["status"] == "Actual":
                 m = M(r)
                 if m.sent: rows.append(m)

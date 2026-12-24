@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
 """Fetches the public alert archive (OpenFEMA, IpawsArchivedAlerts) into a scratch folder, without the Weather Service's messages.
   fetch.py shape <scratch>            one day, prints field names and the sender column only; writes shape1.json
-  fetch.py get <scratch> <sender ...> all months, without the senders named; writes <scratch>/<YYYY-MM>.jsonl.gz and fetch_log.json
-Dropped on arrival: the original XML, the search geometry, polygons and circles. Stdlib only."""
-import sys, os, json, gzip, time, hashlib, urllib.request, urllib.parse, collections, datetime
+  fetch.py get <scratch> <sender ...> everything, without the senders named; writes <scratch>/<YYYY>.jsonl.gz and fetch_log.json
+The documented field `references`, which says what a cancel takes back, is not in the table the API serves (it answers 400 when asked for it);
+it stands only inside the original XML message. So the original is fetched and read here, and its fields are written in the shape count1.py expects.
+Kept beside them: the XML itself without polygons, circles and signature, for the second tool. Stdlib only."""
+import sys, os, re, json, gzip, time, hashlib, urllib.request, urllib.parse, collections, datetime
+import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
 API = "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts"
-SEL = "id,identifier,sender,sent,status,msgType,source,scope,code,note,references,incidents,cogId,info"
+SEL = "id,identifier,sender,sent,status,msgType,cogId,originalMessage"
 H = os.path.dirname(os.path.abspath(__file__))
 TOP = 1000
 
@@ -36,50 +39,88 @@ def paths(o, p="", out=None):
 
 def shape(dst):
     d = call(filter="sent ge '2022-06-15T00:00:00.000Z' and sent lt '2022-06-16T00:00:00.000Z'", select=SEL, top=TOP, count="true", orderby="id")
-    rows = d["IpawsArchivedAlerts"]
+    rows = [slim(r) for r in d["IpawsArchivedAlerts"]]
+    for r in rows: r.pop("xml")
     out = {"day": "2022-06-15", "count": d["metadata"].get("count"), "rows": len(rows), "paths": dict(paths(rows)),
-           "senders": collections.Counter(r["sender"] for r in rows).most_common(12),
+           "senders": collections.Counter(r["sender"] if "noaa.gov" in r["sender"] or "nws" in r["sender"].lower() else "(others: many are a person's work address, not written here)" for r in rows).most_common(12),
            "statuses": collections.Counter(r["status"] for r in rows), "types": collections.Counter(r["msgType"] for r in rows)}
     json.dump(out, open(os.path.join(H, "shape1.json"), "w"), indent=1)
     print(json.dumps(out, indent=1))
 
-def months():
-    y, m = 2012, 6
-    while (y, m) <= (2026, 12):
-        n = (y + (m == 12), m % 12 + 1)
-        yield "%04d-%02d" % (y, m), "%04d-%02d-01T00:00:00.000Z" % (y, m), "%04d-%02d-01T00:00:00.000Z" % n
-        y, m = n
+def windows(days=5):
+    """Five-day windows: over a whole month the archive's own server runs out of time (503)."""
+    d, end = datetime.date(2012, 6, 1), datetime.datetime.now(datetime.timezone.utc).date() + datetime.timedelta(1)
+    while d < end:
+        e = min(d + datetime.timedelta(days), end); yield d.isoformat(), e.isoformat(); d = e
 
 def slim(r):
-    for i in r.get("info") or []:
-        for a in i.get("area") or []:
-            a.pop("polygon", None); a.pop("circle", None)
-        i.pop("resource", None)
+    x = r.pop("originalMessage", None) or ""
+    x = re.sub(r"(?s)<((?:\w+:)?(?:polygon|circle|derefUri))\b[^>]*>.*?</\1>", "", x)
+    x = re.sub(r"(?s)<((?:\w+:)?Signature)\b.*?</\1>", "", x)
+    r["xml"] = x
+    loc = lambda e: e.tag.rsplit("}", 1)[-1]
+    txt = lambda e: (e.text or "").strip()
+    try: root = ET.fromstring(x.encode("utf8"))
+    except ET.ParseError as e:
+        r["xml_error"] = str(e)[:80]; r["references"], r["info"], r["note"] = "", [], ""
+        return r
+    if loc(root) != "alert": root = next((e for e in root.iter() if loc(e) == "alert"), root)
+    top = {}
+    for e in root:
+        if loc(e) != "info": top.setdefault(loc(e), txt(e))
+    r["references"], r["note"] = top.get("references", ""), top.get("note", "")
+    r["info"] = []
+    for i in (e for e in root if loc(e) == "info"):
+        d = {"eventCode": [], "parameter": [], "area": []}
+        for e in i:
+            k = loc(e)
+            if k in ("eventCode", "parameter"):
+                v = {loc(c): txt(c) for c in e}
+                d[k].append({"valueName": v.get("valueName", ""), "value": v.get("value", "")})
+            elif k == "area":
+                g = [{loc(c): txt(c) for c in e2} for e2 in e if loc(e2) == "geocode"]
+                d["area"].append({"areaDesc": next((txt(c) for c in e if loc(c) == "areaDesc"), ""), "geocode": [q.get("value", "") for q in g]})
+            elif k != "resource": d.setdefault(k, txt(e))
+        r["info"].append(d)
     return r
 
-def month(dst, name, a, b, senders):
-    f = "sent ge '%s' and sent lt '%s'" % (a, b) + "".join(" and sender ne '%s'" % s for s in senders)
+def window(dst, a, b, senders):
+    p = os.path.join(dst, "win", a + ".json.gz")
+    if os.path.exists(p): return
+    f = "sent ge '%sT00:00:00.000Z' and sent lt '%sT00:00:00.000Z'" % (a, b) + "".join(" and sender ne '%s'" % s for s in senders)
     ids, rows, skip, want = set(), [], 0, None
     while True:
-        d = call(filter=f, select=SEL, top=TOP, skip=skip, orderby="id", **({"count": "true"} if want is None else {}))
-        if want is None: want = d["metadata"]["count"]
+        d = call(filter=f, select=SEL, top=TOP, skip=skip, count="true", **({"orderby": "id"} if skip else {}))
         got = d["IpawsArchivedAlerts"]
+        if want is None:
+            want = d["metadata"]["count"]
+            if want > TOP: skip = 0; got = call(filter=f, select=SEL, top=TOP, skip=0, orderby="id")["IpawsArchivedAlerts"]
         for r in got:
             if r["id"] not in ids: ids.add(r["id"]); rows.append(slim(r))
         if len(got) < TOP: break
         skip += TOP
-    rows.sort(key=lambda r: (r["sent"], r["id"]))
-    data = "".join(json.dumps(r, sort_keys=True, ensure_ascii=False) + "\n" for r in rows).encode()
-    with open(os.path.join(dst, name + ".jsonl.gz"), "wb") as g, gzip.GzipFile(fileobj=g, mode="wb", mtime=0) as z: z.write(data)
-    print(name, want, len(rows), flush=True)
-    return name, {"count_by_api": want, "rows": len(rows), "sha256": hashlib.sha256(data).hexdigest()}
+    with gzip.open(p + ".part", "wt", encoding="utf8") as g: json.dump({"from": a, "count_by_api": want, "rows": rows}, g, ensure_ascii=False)
+    os.rename(p + ".part", p)
+    if want != len(rows): print(a, "api says", want, "got", len(rows), flush=True)
 
 def get(dst, senders):
-    os.makedirs(dst, exist_ok=True)
-    with ThreadPoolExecutor(6) as ex:
-        res = dict(ex.map(lambda t: month(dst, *t, senders), list(months())))
-    json.dump({"api": API, "fetched_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "without_senders": senders,
-               "rows": sum(v["rows"] for v in res.values()), "months": res}, open(os.path.join(H, "fetch_log.json"), "w"), indent=1)
+    os.makedirs(os.path.join(dst, "win"), exist_ok=True)
+    w = list(windows())
+    with ThreadPoolExecutor(6) as ex: list(ex.map(lambda t: window(dst, *t, senders), w))
+    by, want = collections.defaultdict(dict), collections.Counter()
+    for a, _ in w:
+        d = json.load(gzip.open(os.path.join(dst, "win", a + ".json.gz"), "rt", encoding="utf8"))
+        want["all"] += d["count_by_api"]
+        for r in d["rows"]: by[r["sent"][:4]][r["id"]] = r
+    res = {}
+    for y, rows in sorted(by.items()):
+        rows = sorted(rows.values(), key=lambda r: (r["sent"], r["id"]))
+        data = "".join(json.dumps(r, sort_keys=True, ensure_ascii=False) + "\n" for r in rows).encode()
+        with open(os.path.join(dst, y + ".jsonl.gz"), "wb") as g, gzip.GzipFile(fileobj=g, mode="wb", mtime=0) as z: z.write(data)
+        res[y] = {"rows": len(rows), "xml_unreadable": sum("xml_error" in r for r in rows), "sha256": hashlib.sha256(data).hexdigest()}
+    json.dump({"api": API, "fetched_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "without_senders": senders, "windows": len(w),
+               "count_by_api": want["all"], "rows": sum(v["rows"] for v in res.values()), "years": res}, open(os.path.join(H, "fetch_log.json"), "w"), indent=1)
+    print("done", want["all"], sum(v["rows"] for v in res.values()), flush=True)
 
 if __name__ == "__main__":
     shape(sys.argv[2]) if sys.argv[1] == "shape" else get(sys.argv[2], sys.argv[3:])

@@ -1,0 +1,87 @@
+{
+ "api": "https://www.fema.gov/api/open/v1/IpawsArchivedAlerts",
+ "fetched_utc": "2026-12-24T05:23Z",
+ "without_senders": [
+  "w-nws.webmaster@noaa.gov"
+ ],
+ "windows": 1064,
+ "count_by_api": 84961,
+ "rows": 84961,
+ "years": {
+  "2012": {
+   "rows": 426,
+   "xml_unreadable": 0,
+   "sha256": "25350417eb6fb0fbd1a22a75324772f02a697609bf720edd7e2be8411a506b97"
+  },
+  "2013": {
+   "rows": 1198,
+   "xml_unreadable": 0,
+   "sha256": "37dc6deff65ba4b827a318434dce08214de8b99eeeb653013718cbe52495e617"
+  },
+  "2014": {
+   "rows": 1595,
+   "xml_unreadable": 0,
+   "sha256": "10afe3f4f3f2b8b603afc58207231a6a606e6de7beb505ea70f74cf81438c64d"
+  },
+  "2015": {
+   "rows": 2030,
+   "xml_unreadable": 0,
+   "sha256": "3c367bbf3022c9930d74dcb08a380738b8f7ad88c4b4191f87fc559903a3e9f0"
+  },
+  "2016": {
+   "rows": 2423,
+   "xml_unreadable": 0,
+   "sha256": "bd803974133c0466b93779899c579c85f00a75f6670ef511de407a96003fdbd3"
+  },
+  "2017": {
+   "rows": 2879,
+   "xml_unreadable": 0,
+   "sha256": "bfc0e08f627b2fb8eee6a628c7c601909799e59f44dce880104c790d5b3da142"
+  },
+  "2018": {
+   "rows": 4024,
+   "xml_unreadable": 0,
+   "sha256": "e167566d49252ca058d47d369cc41271a3a86187c975a87bfa1f553535df900a"
+  },
+  "2019": {
+   "rows": 6329,
+   "xml_unreadable": 0,
+   "sha256": "bb7393f04063661b2cf7395ac09e9830370b756a9fa2271356ca3e2bda97f5bc"
+  },
+  "2020": {
+   "rows": 7823,
+   "xml_unreadable": 0,
+   "sha256": "0c9e23459f9d1ffecd99fe3534e85afacf28031c7d04cf2bc4fb2cae558fb993"
+  },
+  "2021": {
+   "rows": 8300,
+   "xml_unreadable": 0,
+   "sha256": "74d00a9a157a9d9580f1c0c0b9247439dd6b830108fdd5f1f276cedd161d56bd"
+  },
+  "2022": {
+   "rows": 8218,
+   "xml_unreadable": 0,
+   "sha256": "f1d79897ea7825e8aec1d2d4701234cba1ec75ce352d6d7ccd0b3133b46db24b"
+  },
+  "2023": {
+   "rows": 8401,
+   "xml_unreadable": 0,
+   "sha256": "72b0b9c964f43c760dfaafd0086608bac67950667b218c6e46fe7f93a4601711"
+  },
+  "2024": {
+   "rows": 9567,
+   "xml_unreadable": 0,
+   "sha256": "5cb5f5e35d84fd755304212ba32bff0595984a70c649904b1d6343f4ce8115ba"
+  },
+  "2025": {
+   "rows": 10129,
+   "xml_unreadable": 0,
+   "sha256": "7946bd270279a730f95757fe7b499fd9661abc642fcbfb3b7644274e3fc169d7"
+  },
+  "2026": {
+   "rows": 11619,
+   "xml_unreadable": 0,
+   "sha256": "848db041a2cef2cc5c224a995527e0f9be4b21991c82cdca0b65c60fc5ab1134"
+  }
+ }
+}
