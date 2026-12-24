@@ -19,3 +19,7 @@ Session 2 (2026-12-24 Berlin): `SESSION2.md`, `count2.py` (pushed 288b586 after 
 written down as Black were searched more often for a weapon (17.3 against 14.5 of 100), less often for stolen goods (11.9 against 14.5) and arrested more often (20.0 against 17.8) than those written down as White; for drugs and under section 60 no difference; for clothing removed
 2.9 standard errors against a bar of 3, so not shown. The person's own word goes with the search as well: the marks stand like stairs. The clothing field is empty in every Metropolitan Police search before February 2024 (1,610,427), and so in 67 of 100 searches
 written Black, 42 of 100 written White.** Next: session 3 — a work, or a put-back.
+
+Session 3 (2026-12-24 Berlin, night 127): `SESSION3.md`, `count3.py` (pushed c718084 after a synthetic run) → `works/if-different/data.json`, `session3.json`; `check3.mjs` → `check3.json` (**50 of 50**); the work `works/if-different/`; `AUDIT.md`, `LINES.md`, `NEIGHBOURS.md`, `JOURNAL.md` extended, two sentences of
+sessions 1 and 2 put right. Predictions: 10 registered; **8 held**, P4 and P7 failed. Found: **the record of nearly twelve years is made of 2,106 different lines, and a hundred of them hold 85 % of all searches; the two words are the same in 73 of 100 lines; of people whose own word is missing the officer wrote one in 87 of 100.** **Work declared:
+*If Different*** (`works/if-different/`). **Project closed**; toolkit account `TOOLKIT.md`.

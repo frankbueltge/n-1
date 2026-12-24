@@ -48,3 +48,23 @@ comparison itself came before this audit, from project 28's lesson, not from T3.
 
 **Did it change the design?** In part. The registration had kept the blank apart from False before this pass, so that is not its doing. What the pass did: the blank was followed month by month and has a section of its own on the page, where a rate alone would
 have stood; and the page says what one *True* covers. *Failure check:* **not triggered**, by a smaller margin than in session 1.
+
+---
+
+# T3, third pass (session 3): *if different*, and what the work says to a visitor
+
+**The proposition.** The law's two words *if different*, which became the title. **At once:** they decide whether a second word comes into being at all. **Translation test:**
+
+| In the law or on the page | Moved | What passes | What does not |
+|---|---|---|---|
+| "and if different, the ethnicity as perceived by the officer" | "Only tell me if you see it otherwise." | A condition. | The comparison. To know whether it is different the officer must have made the second judgement already; the law asks for it to be written only when it disagrees. |
+| an empty right side | "Nothing different." / "I did not fill it in." | Nothing: one blank, two sentences. | Which. By the letter of the law the first is an answer. |
+| "Now you are asked" (the work) | "What are you?" | The demand, and the list. | The street, the officer, and what follows from the answer. |
+
+**Order-words:** *if different* · on the work *Now you are asked*, *What do you say?* **Pass-word:** *say nothing*, which the list of the law may not offer aloud (Note 18) and the page does.
+
+**Did it change the design?** Once. The second row put a sentence on the page that was not there: an empty right side can mean that the officer saw nothing different, though most officers write a word either way (beside 96 of 100 answers there is one). The road's form was fixed in the registration, before this pass. *Failure check:* **not triggered**, by one
+sentence.
+
+**Put right on 2026-12-24 (session 3):** the first pass says of the officer's word that "in the column nobody can answer it". That is not so. A person searched is entitled to a copy of the record, if one was made, on asking within three months (PACE Code A 2023, 3.8(e)), and where the officer's word differs it must be in it (4.3(a)). Somebody can answer
+it, for three months. What nobody can do is answer it in the published file. The sentence stands above as written; the work tells its visitors about the three months.

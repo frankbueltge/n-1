@@ -1,0 +1,306 @@
+{
+ "equal": 50,
+ "of": 50,
+ "figures": [
+  {
+   "figure": "searches, answer White/British",
+   "check": 2329267,
+   "count": 2329267,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer White/Irish",
+   "check": 38427,
+   "count": 38427,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer White/Gypsy or Irish Traveller",
+   "check": 10967,
+   "count": 10967,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer White/any other White background",
+   "check": 365074,
+   "count": 365074,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Mixed/White and Black Caribbean",
+   "check": 59440,
+   "count": 59440,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Mixed/White and Black African",
+   "check": 18424,
+   "count": 18424,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Mixed/White and Asian",
+   "check": 18161,
+   "count": 18161,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Mixed/any other Mixed background",
+   "check": 74956,
+   "count": 74956,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Asian/Indian",
+   "check": 64869,
+   "count": 64869,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Asian/Pakistani",
+   "check": 147882,
+   "count": 147882,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Asian/Bangladeshi",
+   "check": 77752,
+   "count": 77752,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Asian/Chinese",
+   "check": 5681,
+   "count": 5681,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Asian/any other Asian background",
+   "check": 175695,
+   "count": 175695,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Black/African",
+   "check": 232707,
+   "count": 232707,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Black/Caribbean",
+   "check": 175353,
+   "count": 175353,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Black/any other Black background",
+   "check": 293919,
+   "count": 293919,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Other/Arab",
+   "check": 11062,
+   "count": 11062,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer Other/any other ethnic group",
+   "check": 80083,
+   "count": 80083,
+   "equal": true
+  },
+  {
+   "figure": "searches, answer none",
+   "check": 925753,
+   "count": 925753,
+   "equal": true
+  },
+  {
+   "figure": "line White/Irish|Asian|weapons|nothing",
+   "check": 12,
+   "count": 12,
+   "equal": true
+  },
+  {
+   "figure": "line Mixed/White and Black African|Other|other|nothing",
+   "check": 50,
+   "count": 50,
+   "equal": true
+  },
+  {
+   "figure": "line Other/any other ethnic group|Other|other|other",
+   "check": 96,
+   "count": 96,
+   "equal": true
+  },
+  {
+   "figure": "line |Other|weapons|nothing",
+   "check": 7934,
+   "count": 7934,
+   "equal": true
+  },
+  {
+   "figure": "line White/Gypsy or Irish Traveller|none|drugs|nothing",
+   "check": 285,
+   "count": 285,
+   "equal": true
+  },
+  {
+   "figure": "line White/British|White|weapons|arrest",
+   "check": 43149,
+   "count": 43149,
+   "equal": true
+  },
+  {
+   "figure": "line Other/any other ethnic group|Asian|drugs|nothing",
+   "check": 4645,
+   "count": 4645,
+   "equal": true
+  },
+  {
+   "figure": "line Mixed/White and Black Caribbean|Mixed|weapons|none",
+   "check": 15,
+   "count": 15,
+   "equal": true
+  },
+  {
+   "figure": "line Asian/Chinese|Asian|theft|nothing",
+   "check": 247,
+   "count": 247,
+   "equal": true
+  },
+  {
+   "figure": "line White/Irish|White|weapons|other",
+   "check": 128,
+   "count": 128,
+   "equal": true
+  },
+  {
+   "figure": "line Other/Arab|none|weapons|other",
+   "check": 10,
+   "count": 10,
+   "equal": true
+  },
+  {
+   "figure": "line Mixed/any other Mixed background|Other|other|arrest",
+   "check": 113,
+   "count": 113,
+   "equal": true
+  },
+  {
+   "figure": "line Other/Arab|Other|none|other",
+   "check": 76,
+   "count": 76,
+   "equal": true
+  },
+  {
+   "figure": "line Mixed/White and Black African|none|theft|arrest",
+   "check": 55,
+   "count": 55,
+   "equal": true
+  },
+  {
+   "figure": "line White/any other White background|none|drugs|none",
+   "check": 178,
+   "count": 178,
+   "equal": true
+  },
+  {
+   "figure": "line Black/Caribbean|Asian|drugs|other",
+   "check": 88,
+   "count": 88,
+   "equal": true
+  },
+  {
+   "figure": "line White/any other White background|none|none|none",
+   "check": 63,
+   "count": 63,
+   "equal": true
+  },
+  {
+   "figure": "line Mixed/any other Mixed background|Mixed|theft|arrest",
+   "check": 99,
+   "count": 99,
+   "equal": true
+  },
+  {
+   "figure": "line |Mixed|theft|nothing",
+   "check": 387,
+   "count": 387,
+   "equal": true
+  },
+  {
+   "figure": "line Asian/Chinese|Black|weapons|arrest",
+   "check": 15,
+   "count": 15,
+   "equal": true
+  },
+  {
+   "figure": "line Other/Arab|none|theft|arrest",
+   "check": 181,
+   "count": 181,
+   "equal": true
+  },
+  {
+   "figure": "line Other/any other ethnic group|none|other|nothing",
+   "check": 140,
+   "count": 140,
+   "equal": true
+  },
+  {
+   "figure": "line Asian/Indian|Black|none|nothing",
+   "check": 40,
+   "count": 40,
+   "equal": true
+  },
+  {
+   "figure": "line White/British|Black|weapons|nothing",
+   "check": 1294,
+   "count": 1294,
+   "equal": true
+  },
+  {
+   "figure": "line Mixed/White and Black African|Black|other|other",
+   "check": 32,
+   "count": 32,
+   "equal": true
+  },
+  {
+   "figure": "line Black/African|Mixed|drugs|arrest",
+   "check": 14,
+   "count": 14,
+   "equal": true
+  },
+  {
+   "figure": "line Other/Arab|Other|none|none",
+   "check": 390,
+   "count": 390,
+   "equal": true
+  },
+  {
+   "figure": "line Black/Caribbean|Black|none|other",
+   "check": 1068,
+   "count": 1068,
+   "equal": true
+  },
+  {
+   "figure": "line Black/African|Asian|drugs|other",
+   "check": 307,
+   "count": 307,
+   "equal": true
+  },
+  {
+   "figure": "line Other/any other ethnic group|Asian|drugs|other",
+   "check": 1513,
+   "count": 1513,
+   "equal": true
+  },
+  {
+   "figure": "searches held back",
+   "check": 2377,
+   "count": 2377,
+   "equal": true
+  }
+ ]
+}

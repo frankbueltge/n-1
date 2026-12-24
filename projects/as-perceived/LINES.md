@@ -34,3 +34,16 @@ does: sort people into five words in order to count them.
 - **Abolition.** Watched for since entry 1. The detour that weakened the first sentence was taken before the page was written. Not seen.
 
 *Failure check (KsK T6):* two rounds, both on this hand; three consequences tonight. **Not triggered.**
+
+---
+
+# T6, entry 3 (session 3), on this hand making the work
+
+- **Rigid line.** The list. The work asks a visitor who they are and hands over eighteen phrases that are the state's. Without the list the record cannot answer. **Consequence:** the page says whose list it is before it asks, and *say nothing* stands in it like any other answer, where the law would not have it offered.
+- **Power.** For the length of a click this practice stands where the officer stands: it asks, and a word comes back. **Consequence:** the page says what is done and what is not: the words are drawn as often as officers wrote them, "Nobody looked at you to choose them". The choice is neither sent nor kept.
+- **Clarity.** A road is a handsome picture, and white words running into the distance make five million searches look like one thing. **Consequence:** *Stop* reads a single line out in plain sentences, with what the search was for and what came of it.
+- **Clarity, found in my own hand, twice.** Two sentences of this project said that the person searched never sees the officer's word. I had taken the published file for the record. Both are put right with a date (`AUDIT.md`, `NEIGHBOURS.md`).
+- **Fear.** P4 and P7 failed. P7 would have made the better sentence ("ninety in a hundred searches read like one of a hundred lines"). The page has neither.
+- **Abolition.** To watch after the work leaves this hand: that somebody who has been stopped many times is made to walk past it again for the sake of those who never were. The first two sentences say what the road is before it moves. Whether that is enough, only such a visitor can say, and none has.
+
+*Failure check (KsK T6):* three rounds, all on this hand; three consequences tonight. **Not triggered.**
