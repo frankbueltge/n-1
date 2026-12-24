@@ -43,9 +43,9 @@ def who(ss, i, a, b):
     return "seen" if SEEN.search(before) else "told"
 
 def one(path):
-    out = {"T": [], "rows": [], "n": collections.Counter(), "tags": collections.Counter(), "toldtags": collections.Counter()}
+    out = {"T": [], "rows": [], "n": collections.Counter(), "tags": collections.Counter(), "toldtags": collections.Counter(), "years": collections.Counter()}
     for n, line in enumerate(gzip.open(path, "rt"), 1):
-        r = json.loads(line); t = r.get("text") or ""
+        r = json.loads(line); t = r.get("text") or ""; out["years"][str(r.get("date"))[:4]] += 1
         if not C.CALL.search(t): continue
         ss = sentences(t); has = [bool(C.CALL.search(s)) for s in ss]; named = has[:]; g = (r.get("grade") or "?").strip()[:1].upper(); tag = str(r.get("tag") or "").strip().lstrip("Ff0")
         for i, s in enumerate(ss):
@@ -80,10 +80,10 @@ def sums(v):
             "multiple_of_15": round(100 * sum(x % 15 == 0 for x in v) / len(v), 1), "still_after": {str(m): round(100 * sum(x > m for x in v) / len(v), 1) for m in (5, 10, 15, 20, 30, 45, 60, 90, 120, 180, 240)}}
 
 def main(folder, out):
-    fs = sorted(glob.glob(os.path.join(folder, "*.jsonl.gz"))); T = []; rows = []; n = collections.Counter(); tags, tt = collections.Counter(), collections.Counter()
+    fs = sorted(glob.glob(os.path.join(folder, "*.jsonl.gz"))); T = []; rows = []; n = collections.Counter(); tags, tt, years = collections.Counter(), collections.Counter(), collections.Counter()
     with ProcessPoolExecutor(4) as ex:
         for p, o in zip(fs, ex.map(one, fs)):
-            T += [t[:5] + (p,) + t[5:] for t in o["T"]]; rows += o["rows"]; n.update(o["n"]); tags.update(o["tags"]); tt.update(o["toldtags"])
+            T += [t[:5] + (p,) + t[5:] for t in o["T"]]; rows += o["rows"]; n.update(o["n"]); tags.update(o["tags"]); tt.update(o["toldtags"]); years.update(o["years"])
     d = {}
     for t in T: d.setdefault((t[0], t[1], t[2], t[3]), t)
     D = list(d.values()); by = {w: [t for t in D if t[4] == w] for w in ("told", "logged", "seen")}
@@ -93,7 +93,7 @@ def main(folder, out):
            "logged_by_minute": sorted(collections.Counter(int(t[3]) for t in by["logged"]).items()),
            "want_told": dict(collections.Counter(x for t in by["told"] for x in t[8]).most_common()), "want_told_named": sum(bool(t[8]) for t in by["told"]),
            "both_in_one_report": {"distinct": len(pairs), "log_at_least_as_long": sum(b >= a for _, _, a, b in pairs), "log_half_or_more": sum(b >= a / 2 for _, _, a, b in pairs), "median_longest_told": C.med([p[2] for p in pairs]), "median_longest_logged": C.med([p[3] for p in pairs])},
-           "tags_button": tags.most_common(12), "tags_told": tt.most_common(12)}
+           "rows_by_year": dict(sorted(years.items())), "tags_button": tags.most_common(12), "tags_told": tt.most_common(12)}
     json.dump(res, open(out, "w"), indent=1); print(json.dumps({k: v for k, v in res.items() if k != "logged_by_minute"})[:5000])
     if len(sys.argv) > 3: import pickle; pickle.dump(T, open(sys.argv[3], "wb"))
 

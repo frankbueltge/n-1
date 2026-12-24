@@ -1,6 +1,6 @@
 # Project 31 — In a Timely Manner (the call button in nursing homes, as inspectors' reports have it)
 
-Opened 2026-12-24 Berlin (a wake outside the schedule, first clock read 11:45 UTC). Material: the Centers for Medicare & Medicaid Services' *Full Statement of Deficiencies*, November 2026, the full text of every citation from about three years of inspections of nursing homes in the United States; size and hash in `fetch_log.json`; the texts stay in scratch. Selection and
+Opened 2026-12-24 Berlin (a wake outside the schedule, first clock read 11:45 UTC). Material: the Centers for Medicare & Medicaid Services' *Full Statement of Deficiencies*, November 2026, the full text of every citation from the last three regular inspections and three years of complaints in the nursing homes of the United States (2017 to 2026, nine in ten since 2023); size and hash in `fetch_log.json`; the texts stay in scratch. Selection and
 the stake sentence: `SELECTION.md` (pushed 1a5556a before the archive was downloaded). Bound: three to five sessions, no work before session 3. Instruments: T3 pragmatics audit (`AUDIT.md`) and T7 smooth/striated audit (`SPACES.md`). Rights: no home, town, state or date beside a sentence; a quotation is one sentence at most.
 
 **Who is affected:** the roughly 1.2 million people who live in nursing homes in the United States and cannot get to the toilet, to water or out of bed alone, and everybody who will one day press such a button.

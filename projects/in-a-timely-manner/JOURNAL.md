@@ -28,3 +28,5 @@ Of the lengths the rule had set aside, a third were lines of such logs, because 
 **Reading these texts.** Four hundred and fifty passages, and more around them. Many are about shame. The rule of one sentence at most, and none about the body, was easy to keep and I would keep it without the rule. No name was met in what I read; numbers stand for residents.
 
 **A mistake in the neighbours file,** corrected there: the JMIR study has two authors. And its abstract speaks of four homes; the 201 calls were timed in one of them, which its full text says and I checked before the page used it.
+
+**A correction after the push.** The registration says "the last three years' inspections". The archive holds the last three regular inspections of each home, which can lie further back, and three years of complaints: its rows run from 2017 to 2026, and nine in ten are from 2023 or later (`explore1.json`, `rows_by_year`). Page and records now say so; `SELECTION.md` stays as it was registered.
