@@ -1018,6 +1018,29 @@ const PAGES = [
     }),
     ok: (r) => r.phrases === 18 && r.words === 360 && r.forces === 34 && r.years === 391 && r.dots === 12 && r.ticks === 12 && r.trs === 42 && r.sections === 8 && r.fits && r.min_font >= 11,
   },
+  {
+    // project 29, session 3 (2026-12-24 Berlin): the work If Different, built by works/if-different/build.py; data inlined from data.json
+    // (projects/as-perceived/count3.py). Thirty painted lines at a time; nineteen answers; choosing one holds the left side still; Stop reads
+    // the front line out. walk: ten walks of a thousand lines drawn by the page's own code, against the record's share (registered P9).
+    path: 'works/if-different/index.html',
+    probe: async () => {
+      const wait = (ms) => new Promise((ok) => setTimeout(ok, ms)), lines = () => [...document.querySelectorAll('#track .ln')];
+      const n = lines().length, buttons = document.querySelectorAll('#list button').length, trs = document.querySelectorAll('#tab tbody tr').length;
+      const shares = Array.from({ length: 10 }, (_, i) => walk(i + 1, 1000)), drawn = shares.reduce((a, b) => a + b) / 10;
+      const record = D.lines.filter(same).reduce((a, l) => a + l[4], 0) / D.lines.reduce((a, l) => a + l[4], 0);
+      document.querySelector('#list button[data-a="4"]').click();
+      const held = lines().every((e) => e.querySelector('.l').textContent === 'White and BlackCaribbean');
+      document.querySelector('#list button[data-a="18"]').click();
+      const empty = lines().every((e) => e.querySelector('.l').textContent === '') && lines().some((e) => e.querySelector('.r').textContent !== '');
+      document.getElementById('all').click(); document.getElementById('stop').click(); await wait(2500);
+      const read = /searches in the record read like this one/.test(document.getElementById('s2').textContent), at = document.querySelectorAll('.ln.front').length;
+      document.getElementById('stop').click();
+      return { n, buttons, trs, held, empty, read, at, drawn, record, near: Math.abs(drawn - record) <= 0.015,
+        fits: document.documentElement.scrollWidth <= innerWidth,
+        min_font: Math.min(...[...document.querySelectorAll('.in p, .in td, .ln small')].map((e) => parseFloat(getComputedStyle(e).fontSize))) };
+    },
+    ok: (r) => r.n === 30 && r.buttons === 19 && r.trs === 19 && r.held && r.empty && r.read && r.at === 1 && r.near && r.fits && r.min_font >= 11,
+  },
 ];
 
 (async () => {

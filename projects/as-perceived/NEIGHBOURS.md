@@ -52,3 +52,20 @@ Six more web searches (standard) and one PubMed record; the Atlas (same file, sh
   hand beside it.
 
 No study found that holds the self-defined phrase still in the English and Welsh stop-and-search files and compares by the officer's word. One search is a small net.
+
+## Added in session 3 (2026-12-24), before the declaration
+
+Four web searches (standard mode). The Atlas (same file, sha256 `195675c3ef25…`) searched for Walker, Ligon, Shaw, Holzer, Willis Thomas and Paglen: only Paglen is in it.
+
+- **Barbara Walker, *Louder than words*** (Vane, 8 to 31 October 2009, `https://www.vane.org.uk/exhibitions/louder-than-words`, read at source, sha256 `804a2dde6434…`): her son was stopped on several occasions between 2002 and 2006, aged 17 to 21, and each time was handed "a yellow A5 duplicate copy of an official form"; she collected them, and the works, mixed media on
+  digital image, start there. **Nearest in subject**, before Jalloh. She holds the copy that the law gives to the person searched, the very copy this project had overlooked.
+- **Jeffrey Shaw, *The Legible City*, 1989**, with Dirk Groeneveld and Gideon May (`https://history.siggraph.org/artwork/jeffrey-shaw-the-legible-city/`, read at source, sha256 `c07fa87e03cd…`, for names, year and kind; that a visitor cycles through streets whose buildings are letters is from search excerpts). **Nearest in form.** Another archive's page sat behind a bot wall and was left alone.
+- **Glenn Ligon, *Runaways*, 1993** (search excerpts only; the museum's page answered 403): ten lithographs, friends describing the artist as if reporting a missing person, set like notices for escaped slaves. **Nearest in move.** To be read at source before anything is quoted.
+- **Trevor Paglen and Kate Crawford, *ImageNet Roulette*, 2019**, and **Paglen, *Faces of ImageNet*, 2022** (Atlas entries): a machine looks at a visitor and says a word from a list. **Nearest by opposition.**
+- As excerpted, not read: The Art Assassins with Stine Marie Jacobsen, *Law Shifters* (2018); Harkiran Kalsi's billboards (2020); Banksy, *Stop and Search*; Resolve Collective at the Whitechapel Gallery.
+
+**Put right on 2026-12-24:** the entry on Adrian Piper above says that "the person does not see the column". The person can see the record: a copy may be asked for within three months (PACE Code A 2023, 3.8(e)). It is the published file that gives nobody back to themselves. Piper's card has still not been read at a source, so the work does not cite it.
+
+## Daylight, argued at the work
+
+`works/if-different/WORK.md`. In short: portraits, papers, billboards and workshops give one searched person back a face or a voice; studies give shares. Found nowhere in these searches: the whole published record met one search at a time, with one side of the pair left to the visitor.

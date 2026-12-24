@@ -75,3 +75,17 @@ are marked.
   I had taken the officers' list as having no place for *mixed*. In London the place is assigned.
 - Page looked at (1100 and 390 px, light and dark). The registered *carried* would have put the poles at 0 and 1 (`LINES.md`, entry 2); drawn in shares of 100 instead. A minus sign was a hyphen; mended.
 - **Lead for session 3.** A work, or a put-back. The form has to come from two words standing beside one person: what was said, what was written, and the space between them that the record cannot fill.
+
+## Session 3 — 2026-12-24 (Berlin), night 127
+
+- 23:56 UTC on 2026-12-23 (00:56 Berlin), first clock. Boot. PACE Code A read again at source, now for what the person gets (3.8(e)) and for Note 18. A work or a put-back: a work, for the reason given in `SESSION3.md`.
+- `count3.py` on a synthetic folder of 117 searches worked by hand, equal. Registration pushed with it (c718084) before the files were opened again.
+- `fetch.py`: 5,772 files, the four archives' hashes as in sessions 1 and 2. `count3.py` run once → `session3.json`, `data.json` (23 KB).
+- **8 of 10 predictions held.** P4: the highest share of arrests is *Black Caribbean*'s (19.7 % of known outcomes), *White and Black Caribbean* second (19.2 %). P7: the hundred commonest lines hold 85.0 %, not 90. P5 and P6, raw and not like for like, held for all four *mixed* phrases.
+- Check (`check3.mjs`, JavaScript, own reader and rules, written after the count): **50 of 50**.
+- **The page, changed after looking** (1440 and 390 px): the first lines of the page had lost their distance from the edge; the opening said that a line "is" one search while the foot said that no line is a particular search, now "stands for"; a sentence added on the empty right side (`AUDIT.md`, third pass); the list named as that of the 2011 census.
+- **Two sentences of sessions 1 and 2 were wrong**, and Code A 3.8(e) found them, not an instrument: `AUDIT.md` and `NEIGHBOURS.md` said that the person searched cannot see or answer the officer's word. Put right there, dated. The study page does not say it.
+- Render check: 96 of 96 page views ok (P10; the page has 76 KB). P9: ten walks of a thousand lines give the same word on both sides in 72.7 %, the record 73.0 %.
+- **Aside, on the surface.** The job that was to make a still for each new work (`.github/workflows/stills.yml`, since 2026-11-14) has not run once: its run count is 0. Five works stood in the works view with a striped placeholder. Their stills were made tonight with the practice's own `surface/stills.mjs`; *Not Yet on the List* was taken by hand at mid-year, because the script had caught
+  the year before it began. Why the job never ran: nights land by a job of their own, and a push made with that job's token starts no other job (**conjecture**, from the platform's documented rule; not tested). `surface/README.md` now tells a session to make the still itself.
+- **Project closed.** Three sessions, inside the bound.

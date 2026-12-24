@@ -1,0 +1,355 @@
+{
+ "searches_of_a_person": 5105472,
+ "lines": 2106,
+ "lines_given": 1566,
+ "lines_held_back": 540,
+ "searches_held_back": 2377,
+ "commonest": [
+  [
+   "White - British",
+   "White",
+   "drugs",
+   "nothing",
+   882525
+  ],
+  [
+   "White - British",
+   "White",
+   "theft",
+   "nothing",
+   249522
+  ],
+  [
+   "White - British",
+   "White",
+   "drugs",
+   "other",
+   221357
+  ],
+  [
+   "White - British",
+   "White",
+   "weapons",
+   "nothing",
+   199488
+  ],
+  [
+   "White - British",
+   "White",
+   "drugs",
+   "arrest",
+   144573
+  ],
+  [
+   "White - British",
+   "White",
+   "none",
+   "nothing",
+   137212
+  ],
+  [
+   "none",
+   "White",
+   "drugs",
+   "nothing",
+   131827
+  ],
+  [
+   "White - any other White background",
+   "White",
+   "drugs",
+   "nothing",
+   119464
+  ],
+  [
+   "Black - any other Black background",
+   "Black",
+   "drugs",
+   "nothing",
+   108390
+  ],
+  [
+   "none",
+   "Black",
+   "drugs",
+   "nothing",
+   108361
+  ],
+  [
+   "White - British",
+   "White",
+   "other",
+   "nothing",
+   86898
+  ],
+  [
+   "Black - African",
+   "Black",
+   "drugs",
+   "nothing",
+   83938
+  ]
+ ],
+ "commonest_without_an_answer": [
+  "none",
+  "White",
+  "drugs",
+  "nothing",
+  131827
+ ],
+ "share_of_the_hundred_commonest": 0.8497259411078937,
+ "same_word": 3723916,
+ "answers": {
+  "White - British": {
+   "searches": 2329267,
+   "nothing_of_known_outcomes": 0.7250195234758109,
+   "arrest_of_known_outcomes": 0.1369737677503346,
+   "reasons_of_known": {
+    "drugs": 0.6328064675670172,
+    "weapons": 0.13081981114483013,
+    "theft": 0.18017740882389272,
+    "other": 0.056196312464259976
+   }
+  },
+  "White - Irish": {
+   "searches": 38427,
+   "nothing_of_known_outcomes": 0.695507265697907,
+   "arrest_of_known_outcomes": 0.18832155712571658,
+   "reasons_of_known": {
+    "drugs": 0.4876063738648695,
+    "weapons": 0.12599234679307786,
+    "theft": 0.2808270032554686,
+    "other": 0.10557427608658404
+   }
+  },
+  "White - Gypsy or Irish Traveller": {
+   "searches": 10967,
+   "nothing_of_known_outcomes": 0.6817230886268543,
+   "arrest_of_known_outcomes": 0.18571700266260935,
+   "reasons_of_known": {
+    "drugs": 0.4350907855131566,
+    "weapons": 0.16380231090397127,
+    "theft": 0.3611030197106515,
+    "other": 0.040003883872220605
+   }
+  },
+  "White - any other White background": {
+   "searches": 365074,
+   "nothing_of_known_outcomes": 0.6852689278099553,
+   "arrest_of_known_outcomes": 0.169083907029359,
+   "reasons_of_known": {
+    "drugs": 0.5779542725337963,
+    "weapons": 0.11374201909472458,
+    "theft": 0.21341862151782848,
+    "other": 0.09488508685365071
+   }
+  },
+  "Mixed - White and Black Caribbean": {
+   "searches": 59440,
+   "nothing_of_known_outcomes": 0.6628395359245361,
+   "arrest_of_known_outcomes": 0.19242951079285298,
+   "reasons_of_known": {
+    "drugs": 0.6048346422652929,
+    "weapons": 0.19862742272498018,
+    "theft": 0.13855465091144895,
+    "other": 0.05798328409827797
+   }
+  },
+  "Mixed - White and Black African": {
+   "searches": 18424,
+   "nothing_of_known_outcomes": 0.656536633882197,
+   "arrest_of_known_outcomes": 0.1891921759310421,
+   "reasons_of_known": {
+    "drugs": 0.6244914804551619,
+    "weapons": 0.1798832616001415,
+    "theft": 0.13525145922999823,
+    "other": 0.060373798714698425
+   }
+  },
+  "Mixed - White and Asian": {
+   "searches": 18161,
+   "nothing_of_known_outcomes": 0.6814810621072298,
+   "arrest_of_known_outcomes": 0.1426145048972428,
+   "reasons_of_known": {
+    "drugs": 0.6668452380952381,
+    "weapons": 0.15654761904761905,
+    "theft": 0.13357142857142856,
+    "other": 0.04303571428571429
+   }
+  },
+  "Mixed - any other Mixed background": {
+   "searches": 74956,
+   "nothing_of_known_outcomes": 0.6903714565004888,
+   "arrest_of_known_outcomes": 0.15671499945693493,
+   "reasons_of_known": {
+    "drugs": 0.6143966676790905,
+    "weapons": 0.17137443774316252,
+    "theft": 0.14976641934597418,
+    "other": 0.06446247523177276
+   }
+  },
+  "Asian - Indian": {
+   "searches": 64869,
+   "nothing_of_known_outcomes": 0.6817938546782522,
+   "arrest_of_known_outcomes": 0.14643936531922933,
+   "reasons_of_known": {
+    "drugs": 0.7009615855549932,
+    "weapons": 0.13223842097529917,
+    "theft": 0.1202063572396454,
+    "other": 0.0465936362300622
+   }
+  },
+  "Asian - Pakistani": {
+   "searches": 147882,
+   "nothing_of_known_outcomes": 0.708250173322969,
+   "arrest_of_known_outcomes": 0.13638941994579717,
+   "reasons_of_known": {
+    "drugs": 0.7201817546312478,
+    "weapons": 0.14596295001747642,
+    "theft": 0.09376441803565187,
+    "other": 0.040090877315623906
+   }
+  },
+  "Asian - Bangladeshi": {
+   "searches": 77752,
+   "nothing_of_known_outcomes": 0.7001889918707607,
+   "arrest_of_known_outcomes": 0.13953036814580852,
+   "reasons_of_known": {
+    "drugs": 0.7723060990897694,
+    "weapons": 0.12481604622009047,
+    "theft": 0.05643974491742519,
+    "other": 0.04643810977271488
+   }
+  },
+  "Asian - Chinese": {
+   "searches": 5681,
+   "nothing_of_known_outcomes": 0.672265904217298,
+   "arrest_of_known_outcomes": 0.17619728377412439,
+   "reasons_of_known": {
+    "drugs": 0.5996952961340697,
+    "weapons": 0.14130641782517617,
+    "theft": 0.16720624642925158,
+    "other": 0.09179203961150258
+   }
+  },
+  "Asian - any other Asian background": {
+   "searches": 175695,
+   "nothing_of_known_outcomes": 0.7285827558865101,
+   "arrest_of_known_outcomes": 0.1231082152583859,
+   "reasons_of_known": {
+    "drugs": 0.7094261605404236,
+    "weapons": 0.14450561338558068,
+    "theft": 0.0898742697790706,
+    "other": 0.056193956294925115
+   }
+  },
+  "Black - African": {
+   "searches": 232707,
+   "nothing_of_known_outcomes": 0.6944105474805992,
+   "arrest_of_known_outcomes": 0.1730902016302389,
+   "reasons_of_known": {
+    "drugs": 0.6225411550537625,
+    "weapons": 0.19787064832138868,
+    "theft": 0.10643540460899825,
+    "other": 0.07315279201585062
+   }
+  },
+  "Black - Caribbean": {
+   "searches": 175353,
+   "nothing_of_known_outcomes": 0.6717461197019284,
+   "arrest_of_known_outcomes": 0.19721553619976104,
+   "reasons_of_known": {
+    "drugs": 0.6014651925499096,
+    "weapons": 0.2091611042489367,
+    "theft": 0.1065732870085855,
+    "other": 0.08280041619256816
+   }
+  },
+  "Black - any other Black background": {
+   "searches": 293919,
+   "nothing_of_known_outcomes": 0.7237267956235844,
+   "arrest_of_known_outcomes": 0.15911719022627901,
+   "reasons_of_known": {
+    "drugs": 0.5915053992022801,
+    "weapons": 0.22418669674030142,
+    "theft": 0.10554476635884427,
+    "other": 0.07876313769857426
+   }
+  },
+  "Other - Arab": {
+   "searches": 11062,
+   "nothing_of_known_outcomes": 0.6561223520471169,
+   "arrest_of_known_outcomes": 0.18571292865963712,
+   "reasons_of_known": {
+    "drugs": 0.6197283774124375,
+    "weapons": 0.15092412948024098,
+    "theft": 0.18962524252016746,
+    "other": 0.03972225058715409
+   }
+  },
+  "Other - any other ethnic group": {
+   "searches": 80083,
+   "nothing_of_known_outcomes": 0.7006809596604046,
+   "arrest_of_known_outcomes": 0.15346228190971914,
+   "reasons_of_known": {
+    "drugs": 0.6096100932823301,
+    "weapons": 0.14958727602174351,
+    "theft": 0.16722367626333803,
+    "other": 0.07357895443258841
+   }
+  },
+  "none": {
+   "searches": 925753,
+   "nothing_of_known_outcomes": 0.7834995426702513,
+   "arrest_of_known_outcomes": 0.1202893650045733,
+   "reasons_of_known": {
+    "drugs": 0.5774341704166062,
+    "weapons": 0.19589955000725795,
+    "theft": 0.16460095804906372,
+    "other": 0.06206532152707214
+   }
+  }
+ },
+ "mixed_raw": {
+  "White and Black Caribbean": {
+   "White": {
+    "weapons": 0.14464713469688595,
+    "theft": 0.160125299428782
+   },
+   "Black": {
+    "weapons": 0.1770440251572327,
+    "theft": 0.12195540308747856
+   }
+  },
+  "White and Black African": {
+   "White": {
+    "weapons": 0.1489883507050889,
+    "theft": 0.13611281422440222
+   },
+   "Black": {
+    "weapons": 0.17911213754169875,
+    "theft": 0.12282952698657086
+   }
+  },
+  "White and Asian": {
+   "White": {
+    "weapons": 0.12581344902386118,
+    "theft": 0.15804152463588472
+   },
+   "Black": {
+    "weapons": 0.16666666666666666,
+    "theft": 0.13043478260869565
+   }
+  },
+  "any other Mixed background": {
+   "White": {
+    "weapons": 0.13751737630644081,
+    "theft": 0.1720125624259898
+   },
+   "Black": {
+    "weapons": 0.19660683550528646,
+    "theft": 0.1248586181460536
+   }
+  }
+ }
+}
